@@ -1,3 +1,12 @@
+import asset0 from "assets/img/location/busan-gukjeMarket-1.png";
+import asset1 from "assets/img/location/busan-gukjeMarket-2.jpg";
+import asset2 from "assets/img/location/busan-gukjeMarket-3.jpg";
+import asset3 from "assets/img/location/busan-haeundaebeach-1.jpg";
+import asset4 from "assets/img/location/busan-haeundaebeach-2.jpg";
+import asset5 from "assets/img/location/busan-haeundaebeach-3.jpg";
+import asset6 from "assets/img/location/busan-gwangbokstreet-1.jpg";
+import asset7 from "assets/img/location/busan-gwangbokstreet-2.jpg";
+import asset8 from "assets/img/location/busan-gwangbokstreet-3.jpg";
 import React from "react";
 
 // reactstrap components
@@ -56,7 +65,7 @@ function BlogPost() {
                       style={{
                         backgroundImage:
                           "url(" +
-                          require("assets/img/location/busan-gukjeMarket-1.png") +
+                          asset0 +
                           ")"
                       }}
                     />
@@ -97,7 +106,7 @@ function BlogPost() {
                             style={{
                               backgroundImage:
                                 "url(" +
-                                require("assets/img/location/busan-gukjeMarket-2.jpg") +
+                                asset1 +
                                 ")"
                             }}
                           />
@@ -111,7 +120,7 @@ function BlogPost() {
                             style={{
                               backgroundImage:
                                 "url(" +
-                                require("assets/img/location/busan-gukjeMarket-3.jpg") +
+                                asset2 +
                                 ")"
                             }}
                           />
@@ -151,7 +160,7 @@ function BlogPost() {
                       style={{
                         backgroundImage:
                           "url(" +
-                          require("assets/img/location/busan-haeundaebeach-1.jpg") +
+                          asset3 +
                           ")"
                       }}
                     />
@@ -191,7 +200,7 @@ function BlogPost() {
                             style={{
                               backgroundImage:
                                 "url(" +
-                                require("assets/img/location/busan-haeundaebeach-2.jpg") +
+                                asset4 +
                                 ")"
                             }}
                           />
@@ -205,7 +214,7 @@ function BlogPost() {
                             style={{
                               backgroundImage:
                                 "url(" +
-                                require("assets/img/location/busan-haeundaebeach-3.jpg") +
+                                asset5 +
                                 ")"
                             }}
                           />
@@ -244,7 +253,7 @@ function BlogPost() {
                       style={{
                         backgroundImage:
                           "url(" +
-                          require("assets/img/location/busan-gwangbokstreet-1.jpg") +
+                          asset6 +
                           ")"
                       }}
                     />
@@ -282,7 +291,7 @@ function BlogPost() {
                             style={{
                               backgroundImage:
                                 "url(" +
-                                require("assets/img/location/busan-gwangbokstreet-2.jpg") +
+                                asset7 +
                                 ")"
                             }}
                           />
@@ -296,7 +305,7 @@ function BlogPost() {
                             style={{
                               backgroundImage:
                                 "url(" +
-                                require("assets/img/location/busan-gwangbokstreet-3.jpg") +
+                                asset8 +
                                 ")"
                             }}
                           />

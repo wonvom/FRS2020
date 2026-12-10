@@ -1,3 +1,24 @@
+import asset0 from "assets/img/sections/stephanie-krist.jpg";
+import asset1 from "assets/img/sections/federico-beccari.jpg";
+import asset2 from "assets/img/sections/miguel-perales.jpg";
+import asset3 from "assets/img/faces/ayo-ogunseinde-2.jpg";
+import asset4 from "assets/img/sections/roger-keller.jpg";
+import asset5 from "assets/img/faces/kaci-baum-2.jpg";
+import asset6 from "assets/img/sections/joshua-earlesz.jpg";
+import asset7 from "assets/img/faces/erik-lucatero-2.jpg";
+import asset8 from "assets/img/sections/jeff-sheldon.jpg";
+import asset9 from "assets/img/sections/rawpixel-comm.jpg";
+import asset10 from "assets/img/sections/jeremy-yap.jpg";
+import asset11 from "assets/img/sections/val-vesa.jpg";
+import asset12 from "assets/img/sections/rodrigo-ardilha.jpg";
+import asset13 from "assets/img/sections/pedro-lastra.jpg";
+import asset14 from "assets/img/sections/uriel-soberanes.jpg";
+import asset15 from "assets/img/faces/joe-gardner-2.jpg";
+import asset16 from "assets/img/sections/forest-bg.jpg";
+import asset17 from "assets/img/sections/pavel-kosov.jpg";
+import asset18 from "assets/img/sections/ilya-yakover.jpg";
+import asset19 from "assets/img/faces/clem-onojeghuo-3.jpg";
+import asset20 from "assets/img/sections/vincent-versluis.jpg";
 import React from "react";
 
 // reactstrap components
@@ -32,7 +53,7 @@ function SectionBlog() {
                         <img
                           alt="..."
                           className="img"
-                          src={require("assets/img/sections/stephanie-krist.jpg")}
+                          src={asset0}
                         />
                       </div>
                     </Col>
@@ -102,7 +123,7 @@ function SectionBlog() {
                         <img
                           alt="..."
                           className="img"
-                          src={require("assets/img/sections/federico-beccari.jpg")}
+                          src={asset1}
                         />
                       </div>
                     </Col>
@@ -128,7 +149,7 @@ function SectionBlog() {
                           <img
                             alt="..."
                             className="img img-raised"
-                            src={require("assets/img/sections/miguel-perales.jpg")}
+                            src={asset2}
                           />
                         </a>
                       </div>
@@ -151,7 +172,7 @@ function SectionBlog() {
                               <img
                                 alt="..."
                                 className="avatar img-raised mr-2"
-                                src={require("assets/img/faces/ayo-ogunseinde-2.jpg")}
+                                src={asset3}
                               />
                               <span>Mike John</span>
                             </a>
@@ -170,7 +191,7 @@ function SectionBlog() {
                           <img
                             alt="..."
                             className="img img-raised"
-                            src={require("assets/img/sections/roger-keller.jpg")}
+                            src={asset4}
                           />
                         </a>
                       </div>
@@ -193,7 +214,7 @@ function SectionBlog() {
                               <img
                                 alt="..."
                                 className="avatar img-raised mr-2"
-                                src={require("assets/img/faces/kaci-baum-2.jpg")}
+                                src={asset5}
                               />
                               <span>Nickie Kelly</span>
                             </a>
@@ -212,7 +233,7 @@ function SectionBlog() {
                           <img
                             alt="..."
                             className="img img-raised"
-                            src={require("assets/img/sections/joshua-earlesz.jpg")}
+                            src={asset6}
                           />
                         </a>
                       </div>
@@ -238,7 +259,7 @@ function SectionBlog() {
                               <img
                                 alt="..."
                                 className="avatar img-raised mr-2"
-                                src={require("assets/img/faces/erik-lucatero-2.jpg")}
+                                src={asset7}
                               />
                               <span>Mike John</span>
                             </a>
@@ -270,7 +291,7 @@ function SectionBlog() {
                         <img
                           alt="..."
                           className="img"
-                          src={require("assets/img/sections/jeff-sheldon.jpg")}
+                          src={asset8}
                         />
                       </div>
                     </Col>
@@ -341,7 +362,7 @@ function SectionBlog() {
                           <img
                             alt="..."
                             className="img"
-                            src={require("assets/img/sections/rawpixel-comm.jpg")}
+                            src={asset9}
                           />
                         </a>
                       </div>
@@ -356,7 +377,7 @@ function SectionBlog() {
                           <img
                             alt="..."
                             className="img"
-                            src={require("assets/img/sections/jeremy-yap.jpg")}
+                            src={asset10}
                           />
                         </a>
                       </div>
@@ -410,7 +431,7 @@ function SectionBlog() {
                       <img
                         alt="..."
                         className="img img-raised"
-                        src={require("assets/img/sections/val-vesa.jpg")}
+                        src={asset11}
                       />
                     </a>
                   </div>
@@ -446,7 +467,7 @@ function SectionBlog() {
                       <img
                         alt="..."
                         className="img img-raised"
-                        src={require("assets/img/sections/rodrigo-ardilha.jpg")}
+                        src={asset12}
                       />
                     </a>
                   </div>
@@ -484,7 +505,7 @@ function SectionBlog() {
                       <img
                         alt="..."
                         className="img img-raised"
-                        src={require("assets/img/sections/federico-beccari.jpg")}
+                        src={asset1}
                       />
                     </a>
                   </div>
@@ -520,7 +541,7 @@ function SectionBlog() {
                       <img
                         alt="..."
                         className="img img-raised"
-                        src={require("assets/img/sections/pedro-lastra.jpg")}
+                        src={asset13}
                       />
                     </a>
                   </div>
@@ -564,7 +585,7 @@ function SectionBlog() {
                   style={{
                     backgroundImage:
                       "url(" +
-                      require("assets/img/sections/uriel-soberanes.jpg") +
+                      asset14 +
                       ")"
                   }}
                 >
@@ -589,7 +610,7 @@ function SectionBlog() {
                           <img
                             alt="..."
                             className="avatar img-raised mr-2"
-                            src={require("assets/img/faces/joe-gardner-2.jpg")}
+                            src={asset15}
                           />
                           <span>Lynne Barrett</span>
                         </a>
@@ -604,7 +625,7 @@ function SectionBlog() {
                   style={{
                     backgroundImage:
                       "url(" +
-                      require("assets/img/sections/forest-bg.jpg") +
+                      asset16 +
                       ")"
                   }}
                 >
@@ -629,7 +650,7 @@ function SectionBlog() {
                           <img
                             alt="..."
                             className="avatar img-raised mr-2"
-                            src={require("assets/img/faces/erik-lucatero-2.jpg")}
+                            src={asset7}
                           />
                           <span>Eric J Barnes</span>
                         </a>
@@ -646,7 +667,7 @@ function SectionBlog() {
                   style={{
                     backgroundImage:
                       "url(" +
-                      require("assets/img/sections/pavel-kosov.jpg") +
+                      asset17 +
                       ")"
                   }}
                 >
@@ -668,7 +689,7 @@ function SectionBlog() {
                           <img
                             alt="..."
                             className="avatar img-raised mr-2"
-                            src={require("assets/img/faces/kaci-baum-2.jpg")}
+                            src={asset5}
                           />
                           <span>Patricia Beatty</span>
                         </a>
@@ -683,7 +704,7 @@ function SectionBlog() {
                   style={{
                     backgroundImage:
                       "url(" +
-                      require("assets/img/sections/ilya-yakover.jpg") +
+                      asset18 +
                       ")"
                   }}
                 >
@@ -708,7 +729,7 @@ function SectionBlog() {
                           <img
                             alt="..."
                             className="avatar img-raised mr-2"
-                            src={require("assets/img/faces/clem-onojeghuo-3.jpg")}
+                            src={asset19}
                           />
                           <span>Robert Brandon</span>
                         </a>
@@ -723,7 +744,7 @@ function SectionBlog() {
                   style={{
                     backgroundImage:
                       "url(" +
-                      require("assets/img/sections/vincent-versluis.jpg") +
+                      asset20 +
                       ")"
                   }}
                 >
@@ -746,7 +767,7 @@ function SectionBlog() {
                           <img
                             alt="..."
                             className="avatar img-raised mr-2"
-                            src={require("assets/img/faces/ayo-ogunseinde-2.jpg")}
+                            src={asset3}
                           />
                           <span>Ayo Michael</span>
                         </a>

@@ -1,3 +1,4 @@
+import asset0 from "assets/img/sections/suwoncastle.jpg";
 import React from "react";
 
 // reactstrap components
@@ -29,7 +30,7 @@ function BlogPostHeader() {
         ref={pageHeader}
         style={{
           backgroundImage:
-            "url(" + require("assets/img/sections/suwoncastle.jpg") + ")"
+            "url(" + asset0 + ")"
         }}
       >
         <div className="filter" />

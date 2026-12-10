@@ -1,3 +1,7 @@
+import asset0 from "assets/img/sections/por7o.jpg";
+import asset1 from "assets/img/faces/joe-gardner-2.jpg";
+import asset2 from "assets/img/faces/kaci-baum-2.jpg";
+import asset3 from "assets/img/faces/erik-lucatero-2.jpg";
 import React from "react";
 
 // reactstrap components
@@ -128,14 +132,14 @@ function SectionTypography() {
                 <img
                   alt="..."
                   className="img-rounded img-responsive"
-                  src={require("assets/img/sections/por7o.jpg")}
+                  src={asset0}
                 />
                 <div className="img-details">
                   <div className="author">
                     <img
                       alt="..."
                       className="img-circle img-no-padding img-responsive"
-                      src={require("assets/img/faces/joe-gardner-2.jpg")}
+                      src={asset1}
                     />
                   </div>
                   <p>Sonia Green</p>
@@ -146,7 +150,7 @@ function SectionTypography() {
                 <img
                   alt="..."
                   className="img-circle img-no-padding img-responsive"
-                  src={require("assets/img/faces/kaci-baum-2.jpg")}
+                  src={asset2}
                 />
                 <p className="text-center">Brigitte Bardot</p>
               </Col>
@@ -155,7 +159,7 @@ function SectionTypography() {
                 <img
                   alt="..."
                   className="img-thumbnail img-responsive"
-                  src={require("assets/img/faces/erik-lucatero-2.jpg")}
+                  src={asset3}
                 />
                 <p className="text-center">John Keynes</p>
               </Col>

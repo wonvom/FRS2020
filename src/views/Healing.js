@@ -1,3 +1,6 @@
+import asset0 from "assets/img/healing/SpecialTouristZone.jpg";
+import asset1 from "assets/img/healing/TapgolPark.jpg";
+import asset2 from "assets/img/healing/NamiseomIsland.jpg";
 import React from "react";
 
 // reactstrap components
@@ -96,7 +99,7 @@ function BlogPosts() {
                           <img
                             alt="..."
                             className="img img-raised"
-                            src={require("assets/img/healing/SpecialTouristZone.jpg")}
+                            src={asset0}
                           />
                         </a>
                         <p className="image-thumb">Photo by Visit Seoul</p>
@@ -164,7 +167,7 @@ function BlogPosts() {
                           <img
                             alt="..."
                             className="img img-raised"
-                            src={require("assets/img/healing/TapgolPark.jpg")}
+                            src={asset1}
                           />
                           <p className="image-thumb">Photo by Visit Seoul</p>
                         </a>
@@ -228,7 +231,7 @@ function BlogPosts() {
                         <img
                           alt="..."
                           className="img img-raised"
-                          src={require("assets/img/healing/NamiseomIsland.jpg")}
+                          src={asset2}
                         />
                         <p className="image-thumb">Photo by Visit Seoul</p>
                       </a>

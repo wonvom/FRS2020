@@ -1,3 +1,9 @@
+import asset0 from "assets/img/sections/jan-sendereks.jpg";
+import asset1 from "assets/img/sections/anders-jilden.jpg";
+import asset2 from "assets/img/sections/uriel-soberanes.jpg";
+import asset3 from "assets/img/sections/iphone.png";
+import asset4 from "assets/img/sections/ipad.png";
+import asset5 from "assets/img/sections/the-how-photographer.jpg";
 import React from "react";
 
 // reactstrap components
@@ -146,7 +152,7 @@ function SectionHeader() {
                   style={{
                     backgroundImage:
                       "url(" +
-                      require("assets/img/sections/jan-sendereks.jpg") +
+                      asset0 +
                       ")"
                   }}
                 >
@@ -179,7 +185,7 @@ function SectionHeader() {
                   style={{
                     backgroundImage:
                       "url(" +
-                      require("assets/img/sections/anders-jilden.jpg") +
+                      asset1 +
                       ")"
                   }}
                 >
@@ -212,7 +218,7 @@ function SectionHeader() {
                   style={{
                     backgroundImage:
                       "url(" +
-                      require("assets/img/sections/uriel-soberanes.jpg") +
+                      asset2 +
                       ")"
                   }}
                 >
@@ -340,7 +346,7 @@ function SectionHeader() {
                 <div className="iphone-container">
                   <img
                     alt="..."
-                    src={require("assets/img/sections/iphone.png")}
+                    src={asset3}
                   />
                 </div>
               </Col>
@@ -366,7 +372,7 @@ function SectionHeader() {
                 <div className="ipad-container">
                   <img
                     alt="..."
-                    src={require("assets/img/sections/ipad.png")}
+                    src={asset4}
                   />
                 </div>
               </Col>
@@ -420,7 +426,7 @@ function SectionHeader() {
           style={{
             backgroundImage:
               "url(" +
-              require("assets/img/sections/the-how-photographer.jpg") +
+              asset5 +
               ")"
           }}
         >

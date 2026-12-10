@@ -1,3 +1,4 @@
+import asset0 from "assets/img/faces/clem-onojeghuo-2.jpg";
 import React from "react";
 // react plugin used to create switch buttons
 import Switch from "react-bootstrap-switch";
@@ -43,7 +44,7 @@ function Settings() {
                   <div className="fileinput-new img-no-padding">
                     <img
                       alt="..."
-                      src={require("assets/img/faces/clem-onojeghuo-2.jpg")}
+                      src={asset0}
                     />
                   </div>
                   <div className="fileinput-preview fileinput-exists img-no-padding" />

@@ -1,3 +1,4 @@
+import asset0 from "assets/img/sections/david-marcu.jpg";
 import React from "react";
 
 // reactstrap components
@@ -29,7 +30,7 @@ function LandingPageHeader() {
         ref={pageHeader}
         style={{
           backgroundImage:
-            "url(" + require("assets/img/sections/david-marcu.jpg") + ")"
+            "url(" + asset0 + ")"
         }}
       >
         <div className="filter" />

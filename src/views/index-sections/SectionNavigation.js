@@ -1,3 +1,5 @@
+import asset0 from "assets/img/faces/joe-gardner-2.jpg";
+import asset1 from "assets/img/faces/erik-lucatero-2.jpg";
 import React from "react";
 
 // reactstrap components
@@ -165,7 +167,7 @@ function SectionNavigation() {
                           <img
                             alt="..."
                             className="img-circle img-responsive img-no-padding"
-                            src={require("assets/img/faces/joe-gardner-2.jpg")}
+                            src={asset0}
                           />
                         </div>
                       </DropdownToggle>
@@ -359,7 +361,7 @@ function SectionNavigation() {
                           <img
                             alt="..."
                             className="img-circle img-responsive img-no-padding"
-                            src={require("assets/img/faces/erik-lucatero-2.jpg")}
+                            src={asset1}
                           />
                         </div>
                       </DropdownToggle>

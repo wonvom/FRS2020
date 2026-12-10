@@ -1,3 +1,6 @@
+import asset0 from "assets/img/sections/han-ook.jpg";
+import asset1 from "assets/img/sections/fog-low.png";
+import asset2 from "assets/img/creative-tim-white-slim2.png";
 /*eslint-disable*/
 import React from "react";
 import {withRouter} from 'react-router-dom'
@@ -61,7 +64,7 @@ function PresentationHeader({history}) {
           style={{
             backgroundImage:
               // "url(" + require("assets/img/sections/pk-pro-cover.jpg") + ")"
-              "url(" + require("assets/img/sections/han-ook.jpg") + ")"
+              "url(" + asset0 + ")"
               // <img src = "/assets/img/sections/han-ook.jpg">
           }}
         >
@@ -73,13 +76,13 @@ function PresentationHeader({history}) {
                 <div className="fog-low">
                   <img
                     alt="..."
-                    src={require("assets/img/sections/fog-low.png")}
+                    src={asset1}
                   />
                 </div>
                 <div className="fog-low right">
                   <img
                     alt="..."
-                    src={require("assets/img/sections/fog-low.png")}
+                    src={asset1}
                   />
                 </div>
               </div>
@@ -125,7 +128,7 @@ function PresentationHeader({history}) {
               <img
                 alt="..."
                 className="creative-tim-logo"
-                src={require("assets/img/creative-tim-white-slim2.png")}
+                src={asset2}
               />
             </a>
           </h6> */}

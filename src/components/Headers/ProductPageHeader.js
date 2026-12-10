@@ -1,3 +1,4 @@
+import asset0 from "assets/img/sections/clark-street-mercantile.jpg";
 import React from "react";
 
 // reactstrap components
@@ -19,7 +20,7 @@ function ProductPageHeader() {
         style={{
           backgroundImage:
             "url(" +
-            require("assets/img/sections/clark-street-mercantile.jpg") +
+            asset0 +
             ")"
         }}
       >

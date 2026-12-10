@@ -1,3 +1,4 @@
+import asset0 from "assets/img/sections/gyeong-hoiryu.jpg";
 import React from "react";
 
 // reactstrap components
@@ -18,7 +19,7 @@ function ProfilePageHeader() {
         className="page-header page-header-small"
         style={{
           backgroundImage:
-            "url(" + require("assets/img/sections/gyeong-hoiryu.jpg") + ")"
+            "url(" + asset0 + ")"
         }}
       >
         <div className="filter" />

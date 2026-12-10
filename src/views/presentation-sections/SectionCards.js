@@ -1,3 +1,12 @@
+import asset0 from "assets/img/presentation-page/try/purple-card.png";
+import asset1 from "assets/img/presentation-page/try/twitter-card.JPG";
+import asset2 from "assets/img/presentation-page/try/facebook-card.JPG";
+import asset3 from "assets/img/presentation-page/try/pricing-card.JPG";
+import asset4 from "assets/img/presentation-page/try/blog-card.JPG";
+import asset5 from "assets/img/presentation-page/try/capture.jpg";
+import asset6 from "assets/img/presentation-page/try/team-card.JPG";
+import asset7 from "assets/img/presentation-page/try/testimonal-card.JPG";
+import asset8 from "assets/img/presentation-page/try/pricing-card-icon.JPG";
 import React from "react";
 // reactstrap components
 import { Row, Col } from "reactstrap";
@@ -37,7 +46,7 @@ function SectionCards() {
                   <img
                     alt="..."
                     className="grid__img layer"
-                    src={require("assets/img/presentation-page/try/purple-card.png")}
+                    src={asset0}
                   />
                 </a>
               </li>
@@ -50,7 +59,7 @@ function SectionCards() {
                   <img
                     alt="..."
                     className="grid__img layer"
-                    src={require("assets/img/presentation-page/try/twitter-card.JPG")}
+                    src={asset1}
                   />
                 </a>
               </li>
@@ -63,7 +72,7 @@ function SectionCards() {
                   <img
                     alt="..."
                     className="grid__img layer"
-                    src={require("assets/img/presentation-page/try/facebook-card.JPG")}
+                    src={asset2}
                   />
                 </a>
               </li>
@@ -76,7 +85,7 @@ function SectionCards() {
                   <img
                     alt="..."
                     className="grid__img layer"
-                    src={require("assets/img/presentation-page/try/pricing-card.JPG")}
+                    src={asset3}
                   />
                 </a>
               </li>
@@ -89,7 +98,7 @@ function SectionCards() {
                   <img
                     alt="..."
                     className="grid__img layer"
-                    src={require("assets/img/presentation-page/try/blog-card.JPG")}
+                    src={asset4}
                   />
                 </a>
               </li>
@@ -102,7 +111,7 @@ function SectionCards() {
                   <img
                     alt="..."
                     className="grid__img layer"
-                    src={require("assets/img/presentation-page/try/capture.jpg")}
+                    src={asset5}
                   />
                 </a>
               </li>
@@ -115,7 +124,7 @@ function SectionCards() {
                   <img
                     alt="..."
                     className="grid__img layer"
-                    src={require("assets/img/presentation-page/try/team-card.JPG")}
+                    src={asset6}
                   />
                 </a>
               </li>
@@ -128,7 +137,7 @@ function SectionCards() {
                   <img
                     alt="..."
                     className="grid__img layer"
-                    src={require("assets/img/presentation-page/try/testimonal-card.JPG")}
+                    src={asset7}
                   />
                 </a>
               </li>
@@ -141,7 +150,7 @@ function SectionCards() {
                   <img
                     alt="..."
                     className="grid__img layer"
-                    src={require("assets/img/presentation-page/try/pricing-card-icon.JPG")}
+                    src={asset8}
                   />
                 </a>
               </li>

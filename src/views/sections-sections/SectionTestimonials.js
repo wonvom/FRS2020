@@ -1,3 +1,9 @@
+import asset0 from "assets/img/sections/uriel-soberanes.jpg";
+import asset1 from "assets/img/faces/ayo-ogunseinde-2.jpg";
+import asset2 from "assets/img/faces/joe-gardner-2.jpg";
+import asset3 from "assets/img/faces/kaci-baum-2.jpg";
+import asset4 from "assets/img/faces/erik-lucatero-2.jpg";
+import asset5 from "assets/img/faces/clem-onojeghuo-2.jpg";
 import React from "react";
 
 // reactstrap components
@@ -127,7 +133,7 @@ function SectionTestimonials() {
           className="testimonials-1 section-image"
           style={{
             backgroundImage:
-              "url(" + require("assets/img/sections/uriel-soberanes.jpg") + ")"
+              "url(" + asset0 + ")"
           }}
         >
           <Container>
@@ -161,7 +167,7 @@ function SectionTestimonials() {
                           <img
                             alt="..."
                             className="img"
-                            src={require("assets/img/faces/ayo-ogunseinde-2.jpg")}
+                            src={asset1}
                           />
                         </a>
                       </div>
@@ -189,7 +195,7 @@ function SectionTestimonials() {
                           <img
                             alt="..."
                             className="img"
-                            src={require("assets/img/faces/joe-gardner-2.jpg")}
+                            src={asset2}
                           />
                         </a>
                       </div>
@@ -216,7 +222,7 @@ function SectionTestimonials() {
                           <img
                             alt="..."
                             className="img"
-                            src={require("assets/img/faces/kaci-baum-2.jpg")}
+                            src={asset3}
                           />
                         </a>
                       </div>
@@ -402,7 +408,7 @@ function SectionTestimonials() {
                         <img
                           alt="..."
                           className="avatar img-raised mr-2"
-                          src={require("assets/img/faces/joe-gardner-2.jpg")}
+                          src={asset2}
                         />
                         <span>Erik Johnson</span>
                       </a>
@@ -428,7 +434,7 @@ function SectionTestimonials() {
                         <img
                           alt="..."
                           className="avatar img-raised mr-2"
-                          src={require("assets/img/faces/erik-lucatero-2.jpg")}
+                          src={asset4}
                         />
                         <span>Erik Johnson</span>
                       </a>
@@ -455,7 +461,7 @@ function SectionTestimonials() {
                         <img
                           alt="..."
                           className="avatar img-raised mr-2"
-                          src={require("assets/img/faces/kaci-baum-2.jpg")}
+                          src={asset3}
                         />
                         <span>Erik Johnson</span>
                       </a>
@@ -483,7 +489,7 @@ function SectionTestimonials() {
                         <img
                           alt="..."
                           className="avatar img-raised mr-2"
-                          src={require("assets/img/faces/clem-onojeghuo-2.jpg")}
+                          src={asset5}
                         />
                         <span>Erik Johnson</span>
                       </a>
@@ -509,7 +515,7 @@ function SectionTestimonials() {
                         <img
                           alt="..."
                           className="avatar img-raised"
-                          src={require("assets/img/faces/ayo-ogunseinde-2.jpg")}
+                          src={asset1}
                         />
                         <span>Erik Johnson</span>
                       </a>

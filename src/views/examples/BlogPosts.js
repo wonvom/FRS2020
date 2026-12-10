@@ -1,3 +1,6 @@
+import asset0 from "assets/img/sections/bruno-abatti.jpg";
+import asset1 from "assets/img/sections/federico-beccari.jpg";
+import asset2 from "assets/img/sections/leonard-cotte.jpg";
 import React from "react";
 
 // reactstrap components
@@ -50,7 +53,7 @@ function BlogPosts() {
                           <img
                             alt="..."
                             className="img img-raised"
-                            src={require("assets/img/sections/bruno-abatti.jpg")}
+                            src={asset0}
                           />
                         </a>
                       </div>
@@ -95,7 +98,7 @@ function BlogPosts() {
                           <img
                             alt="..."
                             className="img img-raised"
-                            src={require("assets/img/sections/federico-beccari.jpg")}
+                            src={asset1}
                           />
                         </a>
                       </div>
@@ -140,7 +143,7 @@ function BlogPosts() {
                         <img
                           alt="..."
                           className="img img-raised"
-                          src={require("assets/img/sections/leonard-cotte.jpg")}
+                          src={asset2}
                         />
                         <p className="image-thumb">Photo by Cam Adams</p>
                       </a>

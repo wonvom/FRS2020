@@ -1,3 +1,4 @@
+import asset0 from "assets/img/sections/pavel-kosov.jpg";
 import React from "react";
 
 // reactstrap components
@@ -84,7 +85,7 @@ function SectionPreFooterAreas() {
         className="subscribe-line subscribe-line-transparent"
         style={{
           backgroundImage:
-            "url(" + require("assets/img/sections/pavel-kosov.jpg") + ")"
+            "url(" + asset0 + ")"
         }}
       >
         <Container>

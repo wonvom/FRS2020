@@ -1,3 +1,6 @@
+import asset0 from "assets/img/faces/defaultimage.jpg";
+import asset1 from "assets/img/sections/myeongdong.jpg";
+import asset2 from "assets/img/sections/gyeongbokpalace.jpg";
 import React from "react";
 
 // reactstrap components
@@ -105,7 +108,7 @@ function ProfilePage() {
                   <div className="fileinput-new img-no-padding">
                     <img
                       alt="..."
-                      src={require("assets/img/faces/defaultimage.jpg")}
+                      src={asset0}
                     />
                   </div>
                   <div className="name">
@@ -171,7 +174,7 @@ function ProfilePage() {
                             <img
                               alt="..."
                               className="img-circle img-no-padding img-responsive"
-                              src={require("assets/img/sections/myeongdong.jpg")}
+                              src={asset1}
                             />
                           </Col> */}
                           <Col className="ml-auto mr-auto" lg="7" md="4" xs="4">
@@ -201,7 +204,7 @@ function ProfilePage() {
                             <img
                               alt="..."
                               className="img-circle img-no-padding img-responsive"
-                              src={require("assets/img/sections/gyeongbokpalace.jpg")}
+                              src={asset2}
                             />
                           </Col> */}
                           <Col lg="7" md="4" xs="4">
@@ -226,7 +229,7 @@ function ProfilePage() {
                             <img
                               alt="..."
                               className="img-circle img-no-padding img-responsive"
-                              src={require("assets/img/sections/myeongdong.jpg")}
+                              src={asset1}
                             />
                           </Col> */}
                           <Col className="ml-auto mr-auto" lg="7" md="4" xs="4">

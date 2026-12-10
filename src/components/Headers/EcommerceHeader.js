@@ -1,3 +1,4 @@
+import asset0 from "assets/img/ecommerce/balmain_runway.jpg";
 import React from "react";
 
 // reactstrap components
@@ -12,7 +13,7 @@ function EcommerceHeader() {
         className="page-header"
         style={{
           backgroundImage:
-            "url(" + require("assets/img/ecommerce/balmain_runway.jpg") + ")"
+            "url(" + asset0 + ")"
         }}
       >
         <div className="filter" />

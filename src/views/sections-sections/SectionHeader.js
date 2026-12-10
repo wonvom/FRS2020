@@ -1,3 +1,10 @@
+import asset0 from "assets/img/sections/section-header-1.jpg";
+import asset1 from "assets/img/sections/section-header-2.jpg";
+import asset2 from "assets/img/sections/section-header-3.jpg";
+import asset3 from "assets/img/sections/header-1.jpg";
+import asset4 from "assets/img/sections/header-2.jpg";
+import asset5 from "assets/img/video-placeholder.png";
+import asset6 from "assets/video/fireworks.mp4";
 import React from "react";
 
 // reactstrap components
@@ -23,7 +30,7 @@ import {
 // core components
 const items = [
   {
-    src: "url(" + require("assets/img/sections/section-header-1.jpg") + ")",
+    src: "url(" + asset0 + ")",
     content: (
       <Container>
         <Row>
@@ -79,7 +86,7 @@ const items = [
     caption: ""
   },
   {
-    src: "url(" + require("assets/img/sections/section-header-2.jpg") + ")",
+    src: "url(" + asset1 + ")",
     content: (
       <Container>
         <Row>
@@ -135,7 +142,7 @@ const items = [
     caption: ""
   },
   {
-    src: "url(" + require("assets/img/sections/section-header-3.jpg") + ")",
+    src: "url(" + asset2 + ")",
     content: (
       <Container>
         <Row>
@@ -278,7 +285,7 @@ function SectionHeader() {
             className="page-header"
             style={{
               backgroundImage:
-                "url(" + require("assets/img/sections/header-1.jpg") + ")"
+                "url(" + asset3 + ")"
             }}
           >
             <div className="filter" />
@@ -380,7 +387,7 @@ function SectionHeader() {
             className="page-header"
             style={{
               backgroundImage:
-                "url(" + require("assets/img/sections/header-2.jpg") + ")"
+                "url(" + asset4 + ")"
             }}
           >
             <div className="filter" />
@@ -621,7 +628,7 @@ function SectionHeader() {
                 className="video-image"
                 style={{
                   backgroundImage:
-                    "url(" + require("assets/img/video-placeholder.png") + ")"
+                    "url(" + asset5 + ")"
                 }}
               />
               <video
@@ -633,7 +640,7 @@ function SectionHeader() {
                 ref={videoRef}
               >
                 <source
-                  src={require("assets/video/fireworks.mp4")}
+                  src={asset6}
                   type="video/mp4"
                 ></source>
                 Video not supported

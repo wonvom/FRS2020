@@ -1,3 +1,25 @@
+import asset0 from "assets/img/sections/neill-kumar.jpg";
+import asset1 from "assets/img/sections/anders-jilden.jpg";
+import asset2 from "assets/img/faces/ayo-ogunseinde-2.jpg";
+import asset3 from "assets/img/sections/rawpixel-com.jpg";
+import asset4 from "assets/img/faces/erik-lucatero-2.jpg";
+import asset5 from "assets/img/faces/kaci-baum-2.jpg";
+import asset6 from "assets/img/sections/david-marcu.jpg";
+import asset7 from "assets/img/rihanna.jpg";
+import asset8 from "assets/img/sections/mika-matin.jpg";
+import asset9 from "assets/img/sections/uriel-soberanes.jpg";
+import asset10 from "assets/img/sections/leonard-cotte.jpg";
+import asset11 from "assets/img/sections/angelo-pantazis.jpg";
+import asset12 from "assets/img/sections/pavel-kosov.jpg";
+import asset13 from "assets/img/faces/joe-gardner-2.jpg";
+import asset14 from "assets/img/placeholder.jpg";
+import asset15 from "assets/img/sections/ilya-yakover.jpg";
+import asset16 from "assets/img/faces/clem-onojeghuo-3.jpg";
+import asset17 from "assets/img/sections/rawpixel-coms.jpg";
+import asset18 from "assets/img/sections/joshua-stannard.jpg";
+import asset19 from "assets/img/balmain-1.jpg";
+import asset20 from "assets/img/balmain-2.jpg";
+import asset21 from "assets/img/balmain-3.jpg";
 import React from "react";
 
 // reactstrap components
@@ -33,7 +55,7 @@ function SectionCards() {
                     <img
                       alt="..."
                       className="img"
-                      src={require("assets/img/sections/neill-kumar.jpg")}
+                      src={asset0}
                     />
                   </a>
                 </div>
@@ -131,7 +153,7 @@ function SectionCards() {
                     <img
                       alt="..."
                       className="img"
-                      src={require("assets/img/sections/anders-jilden.jpg")}
+                      src={asset1}
                     />
                   </a>
                 </div>
@@ -149,7 +171,7 @@ function SectionCards() {
                         <img
                           alt="..."
                           className="avatar img-raised mr-2"
-                          src={require("assets/img/faces/ayo-ogunseinde-2.jpg")}
+                          src={asset2}
                         />
                         <span>Mike John</span>
                       </a>
@@ -165,7 +187,7 @@ function SectionCards() {
                 style={{
                   backgroundImage:
                     "url(" +
-                    require("assets/img/sections/rawpixel-com.jpg") +
+                    asset3 +
                     ")"
                 }}
               >
@@ -202,7 +224,7 @@ function SectionCards() {
                       <img
                         alt="..."
                         className="avatar img-raised mr-2"
-                        src={require("assets/img/faces/erik-lucatero-2.jpg")}
+                        src={asset4}
                       />
                       <span>Erik Johnson</span>
                     </a>
@@ -230,7 +252,7 @@ function SectionCards() {
                       <img
                         alt="..."
                         className="avatar-big img-raised border-gray"
-                        src={require("assets/img/faces/kaci-baum-2.jpg")}
+                        src={asset5}
                       />
                     </a>
                     <CardTitle tag="h5">Kaci Baum</CardTitle>
@@ -257,7 +279,7 @@ function SectionCards() {
                     <img
                       alt="..."
                       className="img"
-                      src={require("assets/img/sections/david-marcu.jpg")}
+                      src={asset6}
                     />
                   </a>
                 </div>
@@ -275,7 +297,7 @@ function SectionCards() {
                         <img
                           alt="..."
                           className="avatar img-raised mr-2"
-                          src={require("assets/img/rihanna.jpg")}
+                          src={asset7}
                         />
                         <span>Lord Alex</span>
                       </a>
@@ -538,7 +560,7 @@ function SectionCards() {
                 data-background="image"
                 style={{
                   backgroundImage:
-                    "url(" + require("assets/img/sections/mika-matin.jpg") + ")"
+                    "url(" + asset8 + ")"
                 }}
               >
                 <CardBody>
@@ -572,7 +594,7 @@ function SectionCards() {
                 style={{
                   backgroundImage:
                     "url(" +
-                    require("assets/img/sections/uriel-soberanes.jpg") +
+                    asset9 +
                     ")"
                 }}
               >
@@ -597,7 +619,7 @@ function SectionCards() {
                         <img
                           alt="..."
                           className="avatar img-raised mr-2"
-                          src={require("assets/img/faces/ayo-ogunseinde-2.jpg")}
+                          src={asset2}
                         />
                         <span>Ayo Michael</span>
                       </a>
@@ -612,7 +634,7 @@ function SectionCards() {
                 style={{
                   backgroundImage:
                     "url(" +
-                    require("assets/img/sections/david-marcu.jpg") +
+                    asset6 +
                     ")"
                 }}
               >
@@ -645,7 +667,7 @@ function SectionCards() {
                 style={{
                   backgroundImage:
                     "url(" +
-                    require("assets/img/sections/leonard-cotte.jpg") +
+                    asset10 +
                     ")"
                 }}
               >
@@ -696,7 +718,7 @@ function SectionCards() {
                   style={{
                     backgroundImage:
                       "url(" +
-                      require("assets/img/sections/angelo-pantazis.jpg") +
+                      asset11 +
                       ")"
                   }}
                 />
@@ -704,7 +726,7 @@ function SectionCards() {
                   <a href="#pablo" onClick={e => e.preventDefault()}>
                     <img
                       alt="..."
-                      src={require("assets/img/faces/ayo-ogunseinde-2.jpg")}
+                      src={asset2}
                     />
                   </a>
                 </div>
@@ -726,7 +748,7 @@ function SectionCards() {
                   style={{
                     backgroundImage:
                       "url(" +
-                      require("assets/img/sections/pavel-kosov.jpg") +
+                      asset12 +
                       ")"
                   }}
                 />
@@ -734,7 +756,7 @@ function SectionCards() {
                   <a href="#pablo" onClick={e => e.preventDefault()}>
                     <img
                       alt="..."
-                      src={require("assets/img/faces/joe-gardner-2.jpg")}
+                      src={asset13}
                     />
                   </a>
                 </div>
@@ -777,7 +799,7 @@ function SectionCards() {
                   <a href="#pablo" onClick={e => e.preventDefault()}>
                     <img
                       alt="..."
-                      src={require("assets/img/faces/kaci-baum-2.jpg")}
+                      src={asset5}
                     />
                   </a>
                 </div>
@@ -827,7 +849,7 @@ function SectionCards() {
                   <a href="#pablo" onClick={e => e.preventDefault()}>
                     <img
                       alt="..."
-                      src={require("assets/img/faces/erik-lucatero-2.jpg")}
+                      src={asset4}
                     />
                   </a>
                 </div>
@@ -865,7 +887,7 @@ function SectionCards() {
                   <a href="#pablo" onClick={e => e.preventDefault()}>
                     <img
                       alt="..."
-                      src={require("assets/img/placeholder.jpg")}
+                      src={asset14}
                     />
                   </a>
                 </div>
@@ -898,7 +920,7 @@ function SectionCards() {
                   <a href="#pablo" onClick={e => e.preventDefault()}>
                     <img
                       alt="..."
-                      src={require("assets/img/faces/joe-gardner-2.jpg")}
+                      src={asset13}
                     />
                   </a>
                 </div>
@@ -939,7 +961,7 @@ function SectionCards() {
                     <img
                       alt="..."
                       className="img-rounded img-responsive"
-                      src={require("assets/img/sections/ilya-yakover.jpg")}
+                      src={asset15}
                     />
                   </a>
                   <CardBody>
@@ -948,7 +970,7 @@ function SectionCards() {
                         <img
                           alt="..."
                           className="img-circle img-no-padding img-responsive img-raised mr-2"
-                          src={require("assets/img/faces/clem-onojeghuo-3.jpg")}
+                          src={asset16}
                         />
                       </div>
                       <span className="name">Eric Faker</span>
@@ -964,7 +986,7 @@ function SectionCards() {
                   <img
                     alt="..."
                     className="img-rounded img-responsive"
-                    src={require("assets/img/sections/rawpixel-coms.jpg")}
+                    src={asset17}
                   />
                 </a>
                 <CardBody className="details-center">
@@ -973,7 +995,7 @@ function SectionCards() {
                       <img
                         alt="..."
                         className="img-circle img-no-padding img-responsive"
-                        src={require("assets/img/faces/ayo-ogunseinde-2.jpg")}
+                        src={asset2}
                       />
                       <div className="text">
                         <span className="name">Tom Hanks</span>
@@ -990,7 +1012,7 @@ function SectionCards() {
                   <img
                     alt="..."
                     className="img-rounded img-responsive"
-                    src={require("assets/img/sections/joshua-stannard.jpg")}
+                    src={asset18}
                   />
                 </a>
                 <CardBody className="details-center">
@@ -999,7 +1021,7 @@ function SectionCards() {
                       <img
                         alt="..."
                         className="img-circle img-no-padding img-responsive"
-                        src={require("assets/img/faces/erik-lucatero-2.jpg")}
+                        src={asset4}
                       />
                       <div className="text">
                         <span className="name">Sunset Bling</span>
@@ -1022,7 +1044,7 @@ function SectionCards() {
                     <img
                       alt="..."
                       className="img-rounded img-responsive"
-                      src={require("assets/img/balmain-1.jpg")}
+                      src={asset19}
                     />
                   </a>
                   <CardBody>
@@ -1044,7 +1066,7 @@ function SectionCards() {
                     <img
                       alt="..."
                       className="img-rounded img-responsive"
-                      src={require("assets/img/balmain-2.jpg")}
+                      src={asset20}
                     />
                   </a>
                   <CardBody>
@@ -1071,7 +1093,7 @@ function SectionCards() {
                     <img
                       alt="..."
                       className="img-rounded img-responsive"
-                      src={require("assets/img/balmain-3.jpg")}
+                      src={asset21}
                     />
                   </a>
                   <CardBody>

@@ -1,3 +1,12 @@
+import asset0 from "assets/img/location/gangwon-namiseon-1.jpg";
+import asset1 from "assets/img/location/gangwon-namiseom-2.jpg";
+import asset2 from "assets/img/location/gangwon-namiseom-3.jpeg";
+import asset3 from "assets/img/location/gangwon-baengnyong-1.jpg";
+import asset4 from "assets/img/location/gangwon-baengnyong-2.jpg";
+import asset5 from "assets/img/location/gangwon-baengnyong-3.jpg";
+import asset6 from "assets/img/location/gangwon-gangchon-1.jpg";
+import asset7 from "assets/img/location/gangwon-gangchon-2.jpg";
+import asset8 from "assets/img/location/gangwon-gangchon-3.jpg";
 import React from "react";
 
 // reactstrap components
@@ -55,7 +64,7 @@ function BlogPost() {
                       style={{
                         backgroundImage:
                           "url(" +
-                          require("assets/img/location/gangwon-namiseon-1.jpg") +
+                          asset0 +
                           ")"
                       }}
                     />
@@ -109,7 +118,7 @@ function BlogPost() {
                             style={{
                               backgroundImage:
                                 "url(" +
-                                require("assets/img/location/gangwon-namiseom-2.jpg") +
+                                asset1 +
                                 ")"
                             }}
                           />
@@ -123,7 +132,7 @@ function BlogPost() {
                             style={{
                               backgroundImage:
                                 "url(" +
-                                require("assets/img/location/gangwon-namiseom-3.jpeg") +
+                                asset2 +
                                 ")"
                             }}
                           />
@@ -163,7 +172,7 @@ function BlogPost() {
                       style={{
                         backgroundImage:
                           "url(" +
-                          require("assets/img/location/gangwon-baengnyong-1.jpg") +
+                          asset3 +
                           ")"
                       }}
                     />
@@ -197,7 +206,7 @@ function BlogPost() {
                             style={{
                               backgroundImage:
                                 "url(" +
-                                require("assets/img/location/gangwon-baengnyong-2.jpg") +
+                                asset4 +
                                 ")"
                             }}
                           />
@@ -211,7 +220,7 @@ function BlogPost() {
                             style={{
                               backgroundImage:
                                 "url(" +
-                                require("assets/img/location/gangwon-baengnyong-3.jpg") +
+                                asset5 +
                                 ")"
                             }}
                           />
@@ -250,7 +259,7 @@ function BlogPost() {
                       style={{
                         backgroundImage:
                           "url(" +
-                          require("assets/img/location/gangwon-gangchon-1.jpg") +
+                          asset6 +
                           ")"
                       }}
                     />
@@ -285,7 +294,7 @@ function BlogPost() {
                             style={{
                               backgroundImage:
                                 "url(" +
-                                require("assets/img/location/gangwon-gangchon-2.jpg") +
+                                asset7 +
                                 ")"
                             }}
                           />
@@ -299,7 +308,7 @@ function BlogPost() {
                             style={{
                               backgroundImage:
                                 "url(" +
-                                require("assets/img/location/gangwon-gangchon-3.jpg") +
+                                asset8 +
                                 ")"
                             }}
                           />

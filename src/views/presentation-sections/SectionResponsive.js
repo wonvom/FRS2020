@@ -1,3 +1,4 @@
+import asset0 from "assets/img/presentation-page/responsive.png";
 import React from "react";
 
 // reactstrap components
@@ -15,7 +16,7 @@ function SectionResponsive() {
               <div className="phone-container">
                 <img
                   alt="..."
-                  src={require("assets/img/presentation-page/responsive.png")}
+                  src={asset0}
                 />
               </div>
             </Col>

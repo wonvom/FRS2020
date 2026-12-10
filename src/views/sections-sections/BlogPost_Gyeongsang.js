@@ -1,3 +1,10 @@
+import asset0 from "assets/img/location/gyeongsang-hallyeo-1.jpg";
+import asset1 from "assets/img/location/gyeongsang-geumsan-1.jpg";
+import asset2 from "assets/img/location/gyeongsang-geumsan-2.jpg";
+import asset3 from "assets/img/location/gyeongsang-geumsan-3.jpg";
+import asset4 from "assets/img/location/gyeongsang-gyeongju-1.jpg";
+import asset5 from "assets/img/location/gyeongsang-gyeongju-2.jpg";
+import asset6 from "assets/img/location/gyeongsang-gyeongju-3.jpg";
 import React from "react";
 
 // reactstrap components
@@ -55,7 +62,7 @@ function BlogPost() {
                       style={{
                         backgroundImage:
                           "url(" +
-                          require("assets/img/location/gyeongsang-hallyeo-1.jpg") +
+                          asset0 +
                           ")"
                       }}
                     />
@@ -125,7 +132,7 @@ function BlogPost() {
                       style={{
                         backgroundImage:
                           "url(" +
-                          require("assets/img/location/gyeongsang-geumsan-1.jpg") +
+                          asset1 +
                           ")"
                       }}
                     />
@@ -159,7 +166,7 @@ function BlogPost() {
                             style={{
                               backgroundImage:
                                 "url(" +
-                                require("assets/img/location/gyeongsang-geumsan-2.jpg") +
+                                asset2 +
                                 ")"
                             }}
                           />
@@ -173,7 +180,7 @@ function BlogPost() {
                             style={{
                               backgroundImage:
                                 "url(" +
-                                require("assets/img/location/gyeongsang-geumsan-3.jpg") +
+                                asset3 +
                                 ")"
                             }}
                           />
@@ -212,7 +219,7 @@ function BlogPost() {
                       style={{
                         backgroundImage:
                           "url(" +
-                          require("assets/img/location/gyeongsang-gyeongju-1.jpg") +
+                          asset4 +
                           ")"
                       }}
                     />
@@ -248,7 +255,7 @@ function BlogPost() {
                             style={{
                               backgroundImage:
                                 "url(" +
-                                require("assets/img/location/gyeongsang-gyeongju-2.jpg") +
+                                asset5 +
                                 ")"
                             }}
                           />
@@ -262,7 +269,7 @@ function BlogPost() {
                             style={{
                               backgroundImage:
                                 "url(" +
-                                require("assets/img/location/gyeongsang-gyeongju-3.jpg") +
+                                asset6 +
                                 ")"
                             }}
                           />

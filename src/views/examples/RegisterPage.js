@@ -1,3 +1,4 @@
+import asset0 from "assets/img/sections/goseong_beach.jpg";
 import React from "react";
 import Select from "react-select";
 import {withRouter} from "react-router-dom";
@@ -67,7 +68,7 @@ function RegisterPage({history}) {
           className="page-header"
           style={{
             backgroundImage:
-              "url(" + require("assets/img/sections/goseong_beach.jpg") + ")"
+              "url(" + asset0 + ")"
           }}
         >
           <div className="filter" />
@@ -228,7 +229,6 @@ function RegisterPage({history}) {
                       else {
                         localStorage.setItem('age',parseInt(age));
                         localStorage.setItem('email',email);
-                        localStorage.setItem('password',password);
                         localStorage.setItem('nationality',nation);
                         localStorage.setItem('sex',sex);
                         localStorage.setItem('age',parseInt(age));

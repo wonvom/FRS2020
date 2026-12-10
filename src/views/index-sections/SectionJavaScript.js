@@ -1,3 +1,16 @@
+import asset0 from "assets/img/gallery/outfit-gucci.jpg";
+import asset1 from "assets/img/gallery/outfit-paul-smith.jpg";
+import asset2 from "assets/img/gallery/outfit-maison-margiela.jpg";
+import asset3 from "assets/img/gallery/outfit-burberry.jpg";
+import asset4 from "assets/img/gallery/ressence.jpg";
+import asset5 from "assets/img/gallery/gucci-sun.jpg";
+import asset6 from "assets/img/gallery/bottega.jpg";
+import asset7 from "assets/img/gallery/bracelet.jpg";
+import asset8 from "assets/img/sections/pedro-lastra.jpg";
+import asset9 from "assets/img/sections/fabio-mangione.jpg";
+import asset10 from "assets/img/cover.jpg";
+import asset11 from "assets/img/sections/angelo-pantazis.jpg";
+import asset12 from "assets/img/sections/rawpixel-coms.jpg";
 /*eslint-disable*/
 import React from "react";
 // react plugin used to create datetimepicker
@@ -5,7 +18,9 @@ import ReactDatetime from "react-datetime";
 // react plugin used to create switch buttons
 import Switch from "react-bootstrap-switch";
 // react plugin used to create an image gallery
-import { PhotoSwipeGallery } from "react-photoswipe";
+import PhotoSwipeLightbox from "photoswipe/lightbox";
+import PhotoSwipe from "photoswipe";
+import "photoswipe/style.css";
 
 // reactstrap components
 import {
@@ -42,10 +57,6 @@ import ImageUpload from "components/CustomUpload/ImageUpload.js";
 
 // PhotoSwipe items
 
-let options = {
-  //http://photoswipe.com/documentation/options.html
-};
-
 let getThumbnailContent = item => {
   return (
     <div
@@ -54,9 +65,9 @@ let getThumbnailContent = item => {
       itemScope=""
       itemType="http://schema.org/ImageObject"
     >
-      <a data-size="750x1002" href={item.src} itemProp="contentUrl">
+      <a data-pswp-width={item.w} data-pswp-height={item.h} href={item.src} itemProp="contentUrl">
         <img
-          alt="..."
+          alt={item.title || "Gallery photo"}
           className="vertical-image img-rounded img-responsive"
           itemProp="thumbnail"
           src={item.src}
@@ -71,49 +82,49 @@ let getThumbnailContent = item => {
 
 const photoSwipeItems = [
   {
-    src: require("assets/img/gallery/outfit-gucci.jpg"),
+    src: asset0,
     title: "Gucci",
     w: "750",
     h: "1002"
   },
   {
-    src: require("assets/img/gallery/outfit-paul-smith.jpg"),
+    src: asset1,
     title: "Paul Smith",
     w: "750",
     h: "1002"
   },
   {
-    src: require("assets/img/gallery/outfit-maison-margiela.jpg"),
+    src: asset2,
     title: "Maison Margiela",
     w: "750",
     h: "1002"
   },
   {
-    src: require("assets/img/gallery/outfit-burberry.jpg"),
+    src: asset3,
     title: "Burberry",
     w: "750",
     h: "1002"
   },
   {
-    src: require("assets/img/gallery/ressence.jpg"),
+    src: asset4,
     title: "",
     w: "960",
     h: "800"
   },
   {
-    src: require("assets/img/gallery/gucci-sun.jpg"),
+    src: asset5,
     title: "",
     w: "960",
     h: "800"
   },
   {
-    src: require("assets/img/gallery/bottega.jpg"),
+    src: asset6,
     title: "",
     w: "960",
     h: "800"
   },
   {
-    src: require("assets/img/gallery/bracelet.jpg"),
+    src: asset7,
     title: "",
     w: "960",
     h: "800"
@@ -122,23 +133,34 @@ const photoSwipeItems = [
 // carousel items
 const carouselItems = [
   {
-    src: require("assets/img/sections/pedro-lastra.jpg"),
+    src: asset8,
     altText: "Somewhere",
     caption: "Somewhere"
   },
   {
-    src: require("assets/img/sections/fabio-mangione.jpg"),
+    src: asset9,
     altText: "Somewhere else",
     caption: "Somewhere else"
   },
   {
-    src: require("assets/img/cover.jpg"),
+    src: asset10,
     altText: "Here it is",
     caption: "Here it is"
   }
 ];
 
 function SectionJavaScript() {
+  const galleryRef = React.useRef(null);
+  React.useEffect(() => {
+    const lightbox = new PhotoSwipeLightbox({
+      gallery: galleryRef.current,
+      children: "a[data-pswp-width]",
+      pswpModule: PhotoSwipe,
+    });
+    lightbox.init();
+    return () => lightbox.destroy();
+  }, []);
+
   // modals states
   const [classic, setClassic] = React.useState(false);
   const [notice, setNotice] = React.useState(false);
@@ -334,7 +356,7 @@ function SectionJavaScript() {
                           <img
                             alt="..."
                             className="img-rounded img-responsive"
-                            src={require("assets/img/sections/angelo-pantazis.jpg")}
+                            src={asset11}
                           />
                         </div>
                       </Col>
@@ -361,7 +383,7 @@ function SectionJavaScript() {
                           <img
                             alt="..."
                             className="img-rounded img-responsive"
-                            src={require("assets/img/sections/rawpixel-coms.jpg")}
+                            src={asset12}
                           />
                         </div>
                       </Col>
@@ -680,11 +702,13 @@ function SectionJavaScript() {
             <h3>Gallery</h3>
           </div>
           {/* gallery */}
-          <PhotoSwipeGallery
-            items={photoSwipeItems}
-            options={options}
-            thumbnailContent={getThumbnailContent}
-          />
+          <div className="pswp-thumbnails" ref={galleryRef}>
+            {photoSwipeItems.map(item => (
+              <figure className="pswp-thumbnail" key={item.src}>
+                {getThumbnailContent(item)}
+              </figure>
+            ))}
+          </div>
           <div className="clearfix" />
           <Col md="12">
             <div className="title">

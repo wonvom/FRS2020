@@ -1,3 +1,15 @@
+import asset0 from "assets/img/faces/clem-onojeghuo-3.jpg";
+import asset1 from "assets/img/faces/joe-gardner-2.jpg";
+import asset2 from "assets/img/faces/erik-lucatero-2.jpg";
+import asset3 from "assets/img/faces/ayo-ogunseinde-2.jpg";
+import asset4 from "assets/img/sections/jan-sendereks.jpg";
+import asset5 from "assets/img/faces/kaci-baum-1.jpg";
+import asset6 from "assets/img/faces/clem-onojeghuo-1.jpg";
+import asset7 from "assets/img/faces/joe-gardner-1.jpg";
+import asset8 from "assets/img/faces/clem-onojeghuo-2.jpg";
+import asset9 from "assets/img/faces/kaci-baum-2.jpg";
+import asset10 from "assets/img/sections/fabio-mangione.jpg";
+import asset11 from "assets/img/sections/martin-knize.jpg";
 import React from "react";
 
 // reactstrap components
@@ -39,7 +51,7 @@ function SectionTeam() {
                     <a href="#pablo" onClick={e => e.preventDefault()}>
                       <img
                         alt="..."
-                        src={require("assets/img/faces/clem-onojeghuo-3.jpg")}
+                        src={asset0}
                       />
                     </a>
                   </div>
@@ -92,7 +104,7 @@ function SectionTeam() {
                     <a href="#pablo" onClick={e => e.preventDefault()}>
                       <img
                         alt="..."
-                        src={require("assets/img/faces/joe-gardner-2.jpg")}
+                        src={asset1}
                       />
                     </a>
                   </div>
@@ -144,7 +156,7 @@ function SectionTeam() {
                     <a href="#pablo" onClick={e => e.preventDefault()}>
                       <img
                         alt="..."
-                        src={require("assets/img/faces/erik-lucatero-2.jpg")}
+                        src={asset2}
                       />
                     </a>
                   </div>
@@ -196,7 +208,7 @@ function SectionTeam() {
                     <a href="#pablo" onClick={e => e.preventDefault()}>
                       <img
                         alt="..."
-                        src={require("assets/img/faces/ayo-ogunseinde-2.jpg")}
+                        src={asset3}
                       />
                     </a>
                   </div>
@@ -253,7 +265,7 @@ function SectionTeam() {
           className="team-2 section-image"
           style={{
             backgroundImage:
-              "url(" + require("assets/img/sections/jan-sendereks.jpg") + ")"
+              "url(" + asset4 + ")"
           }}
         >
           <Container>
@@ -275,7 +287,7 @@ function SectionTeam() {
                       <img
                         alt="..."
                         className="img"
-                        src={require("assets/img/faces/kaci-baum-1.jpg")}
+                        src={asset5}
                       />
                     </a>
                   </CardImg>
@@ -318,7 +330,7 @@ function SectionTeam() {
                       <img
                         alt="..."
                         className="img"
-                        src={require("assets/img/faces/clem-onojeghuo-1.jpg")}
+                        src={asset6}
                       />
                     </a>
                   </CardImg>
@@ -361,7 +373,7 @@ function SectionTeam() {
                       <img
                         alt="..."
                         className="img"
-                        src={require("assets/img/faces/joe-gardner-1.jpg")}
+                        src={asset7}
                       />
                     </a>
                   </CardImg>
@@ -425,7 +437,7 @@ function SectionTeam() {
                           <img
                             alt="..."
                             className="img"
-                            src={require("assets/img/faces/clem-onojeghuo-3.jpg")}
+                            src={asset0}
                           />
                         </a>
                       </CardImg>
@@ -478,7 +490,7 @@ function SectionTeam() {
                           <img
                             alt="..."
                             className="img"
-                            src={require("assets/img/faces/ayo-ogunseinde-2.jpg")}
+                            src={asset3}
                           />
                         </a>
                       </CardImg>
@@ -531,7 +543,7 @@ function SectionTeam() {
                           <img
                             alt="..."
                             className="img"
-                            src={require("assets/img/faces/clem-onojeghuo-2.jpg")}
+                            src={asset8}
                           />
                         </a>
                       </CardImg>
@@ -584,7 +596,7 @@ function SectionTeam() {
                           <img
                             alt="..."
                             className="img"
-                            src={require("assets/img/faces/kaci-baum-2.jpg")}
+                            src={asset9}
                           />
                         </a>
                       </CardImg>
@@ -638,7 +650,7 @@ function SectionTeam() {
           className="team-4 section-image"
           style={{
             backgroundImage:
-              "url(" + require("assets/img/sections/fabio-mangione.jpg") + ")"
+              "url(" + asset10 + ")"
           }}
         >
           <Container>
@@ -661,7 +673,7 @@ function SectionTeam() {
                       <a href="#pablo" onClick={e => e.preventDefault()}>
                         <img
                           alt="..."
-                          src={require("assets/img/faces/ayo-ogunseinde-2.jpg")}
+                          src={asset3}
                         />
                         <CardTitle tag="h4">Eric Thomson</CardTitle>
                       </a>
@@ -708,7 +720,7 @@ function SectionTeam() {
                       <a href="#pablo" onClick={e => e.preventDefault()}>
                         <img
                           alt="..."
-                          src={require("assets/img/faces/joe-gardner-2.jpg")}
+                          src={asset1}
                         />
                         <CardTitle tag="h4">Sophia West</CardTitle>
                       </a>
@@ -755,7 +767,7 @@ function SectionTeam() {
                       <a href="#pablo" onClick={e => e.preventDefault()}>
                         <img
                           alt="..."
-                          src={require("assets/img/faces/clem-onojeghuo-2.jpg")}
+                          src={asset8}
                         />
                         <CardTitle tag="h4">Lucas Andrew</CardTitle>
                       </a>
@@ -804,7 +816,7 @@ function SectionTeam() {
           className="team-5 section-image"
           style={{
             backgroundImage:
-              "url(" + require("assets/img/sections/martin-knize.jpg") + ")"
+              "url(" + asset11 + ")"
           }}
         >
           <Container>
@@ -828,7 +840,7 @@ function SectionTeam() {
                           <img
                             alt="..."
                             className="img"
-                            src={require("assets/img/faces/erik-lucatero-2.jpg")}
+                            src={asset2}
                           />
                         </a>
                       </CardImg>
@@ -881,7 +893,7 @@ function SectionTeam() {
                           <img
                             alt="..."
                             className="img"
-                            src={require("assets/img/faces/kaci-baum-2.jpg")}
+                            src={asset9}
                           />
                         </a>
                       </CardImg>
@@ -935,7 +947,7 @@ function SectionTeam() {
                           <img
                             alt="..."
                             className="img"
-                            src={require("assets/img/faces/clem-onojeghuo-3.jpg")}
+                            src={asset0}
                           />
                         </a>
                       </CardImg>
@@ -989,7 +1001,7 @@ function SectionTeam() {
                           <img
                             alt="..."
                             className="img"
-                            src={require("assets/img/faces/clem-onojeghuo-2.jpg")}
+                            src={asset8}
                           />
                         </a>
                       </CardImg>

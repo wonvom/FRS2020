@@ -1,3 +1,9 @@
+import asset0 from "assets/img/location/seoul-myeongdong-1.jpg";
+import asset1 from "assets/img/location/seoul-myeongdong-2.jpg";
+import asset2 from "assets/img/location/seoul-myeongdong-3.jpg";
+import asset3 from "assets/img/location/seoul-hongdae-1.jpg";
+import asset4 from "assets/img/location/seoul-hongdae-2.jpg";
+import asset5 from "assets/img/location/seoul-hongdae-3.jpg";
 import React from "react";
 import {withRouter} from "react-router-dom";
 import {isEmpty} from "lodash/isEmpty";
@@ -105,7 +111,7 @@ function BlogPost({history}) {
                       style={{
                         backgroundImage:
                           "url(" +
-                          require("assets/img/location/seoul-myeongdong-1.jpg") +
+                          asset0 +
                           ")"
                       }}
                     />
@@ -132,7 +138,7 @@ function BlogPost({history}) {
                             style={{
                               backgroundImage:
                                 "url(" +
-                                require("assets/img/location/seoul-myeongdong-2.jpg") +
+                                asset1 +
                                 ")"
                             }}
                           />
@@ -146,7 +152,7 @@ function BlogPost({history}) {
                             style={{
                               backgroundImage:
                                 "url(" +
-                                require("assets/img/location/seoul-myeongdong-3.jpg") +
+                                asset2 +
                                 ")"
                             }}
                           />
@@ -188,7 +194,7 @@ function BlogPost({history}) {
                       style={{
                         backgroundImage:
                           "url(" +
-                          require("assets/img/location/seoul-hongdae-1.jpg") +
+                          asset3 +
                           ")"
                       }}
                     />
@@ -218,7 +224,7 @@ function BlogPost({history}) {
                             style={{
                               backgroundImage:
                                 "url(" +
-                                require("assets/img/location/seoul-hongdae-2.jpg") +
+                                asset4 +
                                 ")"
                             }}
                           />
@@ -232,7 +238,7 @@ function BlogPost({history}) {
                             style={{
                               backgroundImage:
                                 "url(" +
-                                require("assets/img/location/seoul-hongdae-3.jpg") +
+                                asset5 +
                                 ")"
                             }}
                           />
@@ -273,7 +279,7 @@ function BlogPost({history}) {
                       style={{
                         backgroundImage:
                           "url(" +
-                          require("assets/img/location/seoul-hongdae-1.jpg") +
+                          asset3 +
                           ")"
                       }}
                     />
@@ -301,7 +307,7 @@ function BlogPost({history}) {
                             style={{
                               backgroundImage:
                                 "url(" +
-                                require("assets/img/location/seoul-hongdae-2.jpg") +
+                                asset4 +
                                 ")"
                             }}
                           />
@@ -315,7 +321,7 @@ function BlogPost({history}) {
                             style={{
                               backgroundImage:
                                 "url(" +
-                                require("assets/img/location/seoul-hongdae-3.jpg") +
+                                asset5 +
                                 ")"
                             }}
                           />

@@ -12,18 +12,12 @@ If you like bright and fresh colors, you will love this Premium Bootstrap 4 and 
 
 **Getting Started**
 
-1.  Install NodeJs from [NodeJs Official Page](https://nodejs.org/en/?ref=creativetim)
-2.  Go to [creative tim website](https://www.creative-tim.com/?ref=pkpr-docs-introduction) and login into your account
-3.  Go to the [downloads section of your account](https://www.creative-tim.com/downloads?ref=pkpr-docs-introduction) (be sure to be logged into your account)
-4.  Press the download button near **Paper Kit PRO React** product (this will download onto your computer a zip file)
-5.  Unzip the downloaded file to a folder in your computer
-6.  Open Terminal
-7.  Go to your file project (where you've unzipped the product)
-8.  Run in terminal `npm install`
-9.  Then run `npm start`
-10.  Or you can simply run `npm run install:clean` which will install `node_modules` and also will start your project.
-11.  Navigate to [https://localhost:3000](https://localhost:3000)
-12.  More information → [react](https://reactjs.org/docs/installation.html?ref=creativetim)
+- Use Node.js 22.12 or later (24 LTS recommended) and npm.
+- Run `npm ci`, then `npm start`. Open [http://localhost:3000](http://localhost:3000).
+- Run `npm run build` for static output in `build/`, or `npm run preview` to check that build locally. Static hosting needs an `index.html` fallback for client-side routes.
+- The legacy server-backed demo pages still reference private-network HTTP endpoints. Do not use real credentials in the demo; a production deployment needs an HTTPS backend.
+- The contact demo links to Google Maps by default. To embed it, provide a Maps Embed API key restricted to your deployment origin via `VITE_GOOGLE_MAPS_EMBED_KEY`.
+- `package-lock.json` is the single lockfile. Run `npm audit` to check dependencies.
 
 **Fully Coded Components**
 
@@ -103,7 +97,7 @@ Once you download the archive, you will be able find a tutorial page inside it e
 
 1.  Download the project's zip
 2.  Make sure you have node.js (<https://nodejs.org/en/>) installed
-3.  Type `npm install` in terminal/console in the source folder where `package.json` is located
+3.  Type `npm ci` in terminal/console in the source folder where `package.json` is located
 4.  You will find all the branding colors inside `src/assets/scss/paper-kit/_variables.scss`. You can change them with a `HEX` value or with other predefined variables.
 5.  Run in terminal `npm start`.
 

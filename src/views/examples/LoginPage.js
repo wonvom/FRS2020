@@ -1,3 +1,4 @@
+import asset0 from "assets/img/sections/2terminal_1.jpg";
 import React from "react";
 import {withRouter} from 'react-router-dom'
 
@@ -41,7 +42,7 @@ function LoginPage({history}) {
           className="page-header"
           style={{
             backgroundImage:
-              "url(" + require("assets/img/sections/2terminal_1.jpg") + ")"
+              "url(" + asset0 + ")"
           }}
         >
           <div className="filter" />
@@ -87,9 +88,7 @@ function LoginPage({history}) {
                       }
                       else{
                         res.json().then((res)=> {
-                          console.log(res)
                           localStorage.setItem('email', email)
-                          localStorage.setItem('password', password)
                           localStorage.setItem('token', res.Authorization)
                           history.push('/') 
                         })

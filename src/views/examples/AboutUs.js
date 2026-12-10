@@ -1,3 +1,9 @@
+import asset0 from "assets/img/faces/wonjong.jpg";
+import asset1 from "assets/img/faces/jieun.jpg";
+import asset2 from "assets/img/faces/yeonji.jpg";
+import asset3 from "assets/img/faces/gisung.jpg";
+import asset4 from "assets/img/faces/minho.jpg";
+import asset5 from "assets/img/faces/jaewoo.jpg";
 import React from "react";
 
 // reactstrap components
@@ -62,7 +68,7 @@ function AboutUs() {
                       {/* <a href="#pablo" onClick={e => e.preventDefault()}> */}
                         <img
                           alt="..."
-                          src={require("assets/img/faces/wonjong.jpg")}
+                          src={asset0}
                         />
                       {/* </a> */}
                     </div>
@@ -108,7 +114,7 @@ function AboutUs() {
                       {/* <a href="#pablo" onClick={e => e.preventDefault()}> */}
                         <img
                           alt="..."
-                          src={require("assets/img/faces/jieun.jpg")}
+                          src={asset1}
                         />
                       {/* </a> */}
                     </div>
@@ -154,7 +160,7 @@ function AboutUs() {
                       {/* <a href="#pablo" onClick={e => e.preventDefault()}> */}
                         <img
                           alt="..."
-                          src={require("assets/img/faces/yeonji.jpg")}
+                          src={asset2}
                         />
                       {/* </a> */}
                     </div>
@@ -200,7 +206,7 @@ function AboutUs() {
                       {/* <a href="#pablo" onClick={e => e.preventDefault()}> */}
                         <img
                           alt="..."
-                          src={require("assets/img/faces/gisung.jpg")}
+                          src={asset3}
                         />
                       {/* </a> */}
                     </div>
@@ -246,7 +252,7 @@ function AboutUs() {
                       {/* <a href="#pablo" onClick={e => e.preventDefault()}> */}
                         <img
                           alt="..."
-                          src={require("assets/img/faces/minho.jpg")}
+                          src={asset4}
                         />
                       {/* </a> */}
                     </div>
@@ -292,7 +298,7 @@ function AboutUs() {
                       {/* <a href="#pablo" onClick={e => e.preventDefault()}> */}
                         <img
                           alt="..."
-                          src={require("assets/img/faces/jaewoo.jpg")}
+                          src={asset5}
                         />
                       {/* </a> */}
                     </div>
