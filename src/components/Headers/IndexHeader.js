@@ -1,3 +1,4 @@
+import asset0 from "assets/img/sections/han-ook.jpg";
 import React from "react";
 
 // reactstrap components
@@ -10,7 +11,7 @@ function IndexHeader() {
       <div
         className="page-header"
         style={{
-          backgroundImage: "url(" + require("assets/img/sections/han-ook.jpg") + ")"
+          backgroundImage: "url(" + asset0 + ")"
         }}
       >
         {/* <div className="filter" /> */}

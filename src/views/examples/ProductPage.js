@@ -1,3 +1,11 @@
+import asset0 from "assets/img/jacket-1.jpg";
+import asset1 from "assets/img/jacket-2.jpg";
+import asset2 from "assets/img/jacket-3.jpg";
+import asset3 from "assets/img/jacket-4.jpg";
+import asset4 from "assets/img/gallery/paul-smith.jpg";
+import asset5 from "assets/img/balmain-1.jpg";
+import asset6 from "assets/img/balmain-2.jpg";
+import asset7 from "assets/img/balmain-3.jpg";
 import React from "react";
 // react plugin used to create DropdownMenu for selecting items
 import Select from "react-select";
@@ -28,22 +36,22 @@ import FooterBlack from "components/Footers/FooterBlack.js";
 // carousel items
 const carouselItems = [
   {
-    src: require("assets/img/jacket-1.jpg"),
+    src: asset0,
     altText: "Somewhere",
     caption: "Somewhere"
   },
   {
-    src: require("assets/img/jacket-2.jpg"),
+    src: asset1,
     altText: "Somewhere else",
     caption: "Somewhere else"
   },
   {
-    src: require("assets/img/jacket-3.jpg"),
+    src: asset2,
     altText: "Here it is",
     caption: "Here it is"
   },
   {
-    src: require("assets/img/jacket-4.jpg"),
+    src: asset3,
     altText: "Here it is",
     caption: "Here it is"
   }
@@ -451,7 +459,7 @@ function ProductPage() {
                 <img
                   alt="..."
                   className="img-rounded img-responsive"
-                  src={require("assets/img/gallery/paul-smith.jpg")}
+                  src={asset4}
                 />
               </Col>
             </Row>
@@ -471,7 +479,7 @@ function ProductPage() {
                       <img
                         alt="..."
                         className="img-rounded img-responsive"
-                        src={require("assets/img/balmain-1.jpg")}
+                        src={asset5}
                       />
                     </a>
                     <CardBody>
@@ -495,7 +503,7 @@ function ProductPage() {
                       <img
                         alt="..."
                         className="img-rounded img-responsive"
-                        src={require("assets/img/balmain-2.jpg")}
+                        src={asset6}
                       />
                     </a>
                     <CardBody>
@@ -517,7 +525,7 @@ function ProductPage() {
                       <img
                         alt="..."
                         className="img-rounded img-responsive"
-                        src={require("assets/img/balmain-3.jpg")}
+                        src={asset7}
                       />
                     </a>
                     <CardBody>

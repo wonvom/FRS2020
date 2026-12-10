@@ -1,3 +1,19 @@
+import asset0 from "assets/img/presentation-page/screenshots/Seoul.PNG";
+import asset1 from "assets/img/presentation-page/screenshots/Busan.PNG";
+import asset2 from "assets/img/presentation-page/screenshots/Daegu.PNG";
+import asset3 from "assets/img/presentation-page/screenshots/Daejeon.PNG";
+import asset4 from "assets/img/presentation-page/screenshots/Gangwon.PNG";
+import asset5 from "assets/img/presentation-page/screenshots/Jeonju.PNG";
+import asset6 from "assets/img/presentation-page/screenshots/Incheon.PNG";
+import asset7 from "assets/img/presentation-page/screenshots/Ulsan.PNG";
+import asset8 from "assets/img/presentation-page/screenshots/Jeju.PNG";
+import asset9 from "assets/img/presentation-page/screenshots/Gyeonggi.PNG";
+import asset10 from "assets/img/presentation-page/screenshots/Gyeongsang.PNG";
+import asset11 from "assets/img/presentation-page/screenshots/Jeonla.PNG";
+import asset12 from "assets/img/presentation-page/screenshots/blogpost-cards.jpg";
+import asset13 from "assets/img/presentation-page/screenshots/blogpost-2-cards.jpg";
+import asset14 from "assets/img/presentation-page/screenshots/coloured-picind-card.jpg";
+import asset15 from "assets/img/presentation-page/screenshots/team-3.jpg";
 import React from "react";
 
 // reactstrap components
@@ -48,28 +64,28 @@ function SectionSections() {
                 <Col md="3">
                   <a href = {(age === '20') &&(nation === 'usa') && (sex === 'male') ? "/blog-post-seoul0" :"/blog-post-seoul"}><img
                     alt="..."
-                    src={require("assets/img/presentation-page/screenshots/Seoul.PNG")}
+                    src={asset0}
                   />
                   </a>
                 </Col>
                 <Col md="3">
                   <a href = {(age === '40') &&(nation === 'en') && (sex === 'female') ? "/blog-post-busan0" :"/blog-post-busan"}><img
                     alt="..."
-                    src={require("assets/img/presentation-page/screenshots/Busan.PNG")}
+                    src={asset1}
                   />
                   </a>
                 </Col>
                 <Col md="3">
                   <a href = "/blog-post-daegu"><img
                     alt="..."
-                    src={require("assets/img/presentation-page/screenshots/Daegu.PNG")}
+                    src={asset2}
                   />
                   </a>
                 </Col>
                 <Col md="3">
                   <a href = "/blog-post-daejeon"><img
                     alt="..."
-                    src={require("assets/img/presentation-page/screenshots/Daejeon.PNG")}
+                    src={asset3}
                   />
                   </a>
                 </Col>
@@ -78,27 +94,27 @@ function SectionSections() {
                 <Col md="3">
                 <a href = "/blog-post-gangwon"><img
                     alt="..."
-                    src={require("assets/img/presentation-page/screenshots/Gangwon.PNG")}
+                    src={asset4}
                   />
                   </a>
                 </Col>
                 <Col md="3">
                 <a href = "/blog-post-jeonju"><img
                     alt="..."
-                    src={require("assets/img/presentation-page/screenshots/Jeonju.PNG")}
+                    src={asset5}
                   />
                   </a>
                 </Col>
                 <Col md="3">
                 <a href = "/blog-post-incheon"><img
                     alt="..."
-                    src={require("assets/img/presentation-page/screenshots/Incheon.PNG")}
+                    src={asset6}
                   /></a>
                 </Col>
                 <Col md="3">
                 <a href = "/blog-post-ulsan"><img
                     alt="..."
-                    src={require("assets/img/presentation-page/screenshots/Ulsan.PNG")}
+                    src={asset7}
                   /></a>
                 </Col>
               </Row>
@@ -106,14 +122,14 @@ function SectionSections() {
                 <Col md="3">
                 <a href = "/blog-post-jeju"><img
                     alt="..."
-                    src={require("assets/img/presentation-page/screenshots/Jeju.PNG")}
+                    src={asset8}
                   />
                   </a>
                 </Col>
                 <Col md="3">
                 <a href = "/blog-post-gyeonggi"><img
                     alt="..."
-                    src={require("assets/img/presentation-page/screenshots/Gyeonggi.PNG")}
+                    src={asset9}
                   />
                   </a>
                 
@@ -121,7 +137,7 @@ function SectionSections() {
                 <Col md="3">
                 <a href = "/blog-post-gyeongsang"><img
                     alt="..."
-                    src={require("assets/img/presentation-page/screenshots/Gyeongsang.PNG")}
+                    src={asset10}
                   />
                   </a>
                   
@@ -129,7 +145,7 @@ function SectionSections() {
                 <Col md="3">
                 <a href = "/blog-post-jeonla"><img
                     alt="..."
-                    src={require("assets/img/presentation-page/screenshots/Jeonla.PNG")}
+                    src={asset11}
                   />
                   </a>
                   
@@ -139,25 +155,25 @@ function SectionSections() {
                 <Col md="3">
                   <img
                     alt="..."
-                    src={require("assets/img/presentation-page/screenshots/blogpost-cards.jpg")}
+                    src={asset12}
                   />
                 </Col>
                 <Col md="3">
                   <img
                     alt="..."
-                    src={require("assets/img/presentation-page/screenshots/blogpost-2-cards.jpg")}
+                    src={asset13}
                   />
                 </Col>
                 <Col md="3">
                   <img
                     alt="..."
-                    src={require("assets/img/presentation-page/screenshots/coloured-picind-card.jpg")}
+                    src={asset14}
                   />
                 </Col>
                 <Col md="3">
                   <img
                     alt="..."
-                    src={require("assets/img/presentation-page/screenshots/team-3.jpg")}
+                    src={asset15}
                   />
                 </Col>
               </Row> */}

@@ -1,3 +1,16 @@
+import asset0 from "assets/img/sections/pavel-kosov.jpg";
+import asset1 from "assets/img/sections/gukhwa-jang.jpg";
+import asset2 from "assets/img/sections/joshua-stannard.jpg";
+import asset3 from "assets/img/sections/ilya-yakover.jpg";
+import asset4 from "assets/img/sections/opt_pk_react_thumbnail.jpg";
+import asset5 from "assets/img/sections/argon-dashboard-pro-react.jpg";
+import asset6 from "assets/img/sections/blk-design-system-pro-react.jpg";
+import asset7 from "assets/img/sections/angelo-pantazis.jpg";
+import asset8 from "assets/img/sections/patrick-tomasso.jpg";
+import asset9 from "assets/img/sections/luke-chesser.jpg";
+import asset10 from "assets/img/sections/rawpixel-coms.jpg";
+import asset11 from "assets/img/sections/sebastien-gabrieles.jpg";
+import asset12 from "assets/img/sections/john-towner.jpg";
 /*eslint-disable*/
 import React from "react";
 
@@ -119,7 +132,7 @@ function SectionProject() {
                   style={{
                     backgroundImage:
                       "url(" +
-                      require("assets/img/sections/pavel-kosov.jpg") +
+                      asset0 +
                       ")"
                   }}
                 >
@@ -153,7 +166,7 @@ function SectionProject() {
                   style={{
                     backgroundImage:
                       "url(" +
-                      require("assets/img/sections/gukhwa-jang.jpg") +
+                      asset1 +
                       ")"
                   }}
                 >
@@ -188,7 +201,7 @@ function SectionProject() {
                   style={{
                     backgroundImage:
                       "url(" +
-                      require("assets/img/sections/joshua-stannard.jpg") +
+                      asset2 +
                       ")"
                   }}
                 >
@@ -221,7 +234,7 @@ function SectionProject() {
                   style={{
                     backgroundImage:
                       "url(" +
-                      require("assets/img/sections/ilya-yakover.jpg") +
+                      asset3 +
                       ")"
                   }}
                 >
@@ -279,7 +292,7 @@ function SectionProject() {
                       <img
                         alt="..."
                         className="img"
-                        src={require("assets/img/sections/opt_pk_react_thumbnail.jpg")}
+                        src={asset4}
                       />
                     </a>
                   </CardImg>
@@ -311,7 +324,7 @@ function SectionProject() {
                       <img
                         alt="..."
                         className="img"
-                        src={require("assets/img/sections/argon-dashboard-pro-react.jpg")}
+                        src={asset5}
                       />
                     </a>
                   </CardImg>
@@ -347,7 +360,7 @@ function SectionProject() {
                       <img
                         alt="..."
                         className="img"
-                        src={require("assets/img/sections/blk-design-system-pro-react.jpg")}
+                        src={asset6}
                       />
                     </a>
                   </CardImg>
@@ -395,7 +408,7 @@ function SectionProject() {
                       <img
                         alt="..."
                         className="img"
-                        src={require("assets/img/sections/angelo-pantazis.jpg")}
+                        src={asset7}
                       />
                     </a>
                   </CardImg>
@@ -421,7 +434,7 @@ function SectionProject() {
                       <img
                         alt="..."
                         className="img"
-                        src={require("assets/img/sections/patrick-tomasso.jpg")}
+                        src={asset8}
                       />
                     </a>
                   </CardImg>
@@ -447,7 +460,7 @@ function SectionProject() {
                       <img
                         alt="..."
                         className="img"
-                        src={require("assets/img/sections/luke-chesser.jpg")}
+                        src={asset9}
                       />
                     </a>
                   </CardImg>
@@ -473,7 +486,7 @@ function SectionProject() {
                       <img
                         alt="..."
                         className="img"
-                        src={require("assets/img/sections/rawpixel-coms.jpg")}
+                        src={asset10}
                       />
                     </a>
                   </CardImg>
@@ -497,7 +510,7 @@ function SectionProject() {
                       <img
                         alt="..."
                         className="img"
-                        src={require("assets/img/sections/patrick-tomasso.jpg")}
+                        src={asset8}
                       />
                     </a>
                   </CardImg>
@@ -521,7 +534,7 @@ function SectionProject() {
                       <img
                         alt="..."
                         className="img"
-                        src={require("assets/img/sections/rawpixel-coms.jpg")}
+                        src={asset10}
                       />
                     </a>
                   </CardImg>
@@ -559,7 +572,7 @@ function SectionProject() {
                     style={{
                       backgroundImage:
                         "url(" +
-                        require("assets/img/sections/sebastien-gabrieles.jpg") +
+                        asset11 +
                         ")"
                     }}
                   >
@@ -685,7 +698,7 @@ function SectionProject() {
                     style={{
                       backgroundImage:
                         "url(" +
-                        require("assets/img/sections/john-towner.jpg") +
+                        asset12 +
                         ")"
                     }}
                   >

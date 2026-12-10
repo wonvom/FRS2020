@@ -1,3 +1,7 @@
+import asset0 from "assets/img/faces/ayo-ogunseinde-2.jpg";
+import asset1 from "assets/img/faces/kaci-baum-2.jpg";
+import asset2 from "assets/img/faces/erik-lucatero-2.jpg";
+import asset3 from "assets/img/faces/clem-onojeghuo-2.jpg";
 import React from "react";
 
 // reactstrap components
@@ -61,7 +65,7 @@ function SearchWithSidebar() {
                           <img
                             alt="..."
                             className="img-circle img-no-padding img-responsive"
-                            src={require("assets/img/faces/ayo-ogunseinde-2.jpg")}
+                            src={asset0}
                           />
                         </Col>
                         <Col className="description" md="6" xs="4">
@@ -96,7 +100,7 @@ function SearchWithSidebar() {
                           <img
                             alt="..."
                             className="img-circle img-no-padding img-responsive"
-                            src={require("assets/img/faces/kaci-baum-2.jpg")}
+                            src={asset1}
                           />
                         </Col>
                         <Col className="description" md="6" xs="4">
@@ -129,7 +133,7 @@ function SearchWithSidebar() {
                           <img
                             alt="..."
                             className="img-circle img-no-padding img-responsive"
-                            src={require("assets/img/faces/erik-lucatero-2.jpg")}
+                            src={asset2}
                           />
                         </Col>
                         <Col className="description" md="6" xs="4">
@@ -162,7 +166,7 @@ function SearchWithSidebar() {
                           <img
                             alt="..."
                             className="img-circle img-no-padding img-responsive"
-                            src={require("assets/img/faces/clem-onojeghuo-2.jpg")}
+                            src={asset3}
                           />
                         </Col>
                         <Col className="description" md="6" xs="4">

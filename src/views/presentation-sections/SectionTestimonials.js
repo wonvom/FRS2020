@@ -1,3 +1,7 @@
+import asset0 from "assets/img/demo/vodafone.jpg";
+import asset1 from "assets/img/demo/microsoft.jpg";
+import asset2 from "assets/img/demo/harvard.jpg";
+import asset3 from "assets/img/demo/stanford.jpg";
 import React from "react";
 
 // reactstrap components
@@ -306,16 +310,16 @@ function SectionTestimonials() {
           <Container>
             <Row className="justify-content-center">
               <Col md="2" xs="5">
-                <img alt="..." src={require("assets/img/demo/vodafone.jpg")} />
+                <img alt="..." src={asset0} />
               </Col>
               <Col md="2" xs="5">
-                <img alt="..." src={require("assets/img/demo/microsoft.jpg")} />
+                <img alt="..." src={asset1} />
               </Col>
               <Col md="2" xs="5">
-                <img alt="..." src={require("assets/img/demo/harvard.jpg")} />
+                <img alt="..." src={asset2} />
               </Col>
               <Col md="2" xs="5">
-                <img alt="..." src={require("assets/img/demo/stanford.jpg")} />
+                <img alt="..." src={asset3} />
               </Col>
             </Row>
           </Container>

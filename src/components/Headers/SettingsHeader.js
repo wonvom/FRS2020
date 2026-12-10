@@ -1,3 +1,4 @@
+import asset0 from "assets/img/sections/joshua-earles.jpg";
 import React from "react";
 
 // reactstrap components
@@ -11,7 +12,7 @@ function SettingsHeader() {
         className="page-header page-header-xs settings-background"
         style={{
           backgroundImage:
-            "url(" + require("assets/img/sections/joshua-earles.jpg") + ")"
+            "url(" + asset0 + ")"
         }}
       >
         <div className="filter" />

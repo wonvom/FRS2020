@@ -1,3 +1,4 @@
+import asset0 from "assets/img/rihanna_cover.jpg";
 import React from "react";
 
 // reactstrap components
@@ -11,7 +12,7 @@ function TwitterRedesignHeader() {
         className="page-header page-header-small"
         style={{
           backgroundImage:
-            "url(" + require("assets/img/rihanna_cover.jpg") + ")"
+            "url(" + asset0 + ")"
         }}
       >
         <div className="filter" />

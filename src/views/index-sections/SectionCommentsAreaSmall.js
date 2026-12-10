@@ -1,3 +1,6 @@
+import asset0 from "assets/img/faces/clem-onojeghuo-2.jpg";
+import asset1 from "assets/img/faces/kaci-baum-2.jpg";
+import asset2 from "assets/img/faces/erik-lucatero-2.jpg";
 import React from "react";
 
 // reactstrap components
@@ -39,7 +42,7 @@ function SectionCommentsAreaSmall() {
                       <Media
                         alt="..."
                         object
-                        src={require("assets/img/faces/clem-onojeghuo-2.jpg")}
+                        src={asset0}
                       />
                     </div>
                   </a>
@@ -103,7 +106,7 @@ function SectionCommentsAreaSmall() {
                       <Media
                         alt="..."
                         object
-                        src={require("assets/img/faces/kaci-baum-2.jpg")}
+                        src={asset1}
                       />
                     </div>
                   </a>
@@ -159,7 +162,7 @@ function SectionCommentsAreaSmall() {
                           <Media
                             alt="..."
                             object
-                            src={require("assets/img/faces/erik-lucatero-2.jpg")}
+                            src={asset2}
                           />
                         </div>
                       </a>
@@ -222,7 +225,7 @@ function SectionCommentsAreaSmall() {
                       <Media
                         alt="..."
                         object
-                        src={require("assets/img/faces/clem-onojeghuo-2.jpg")}
+                        src={asset0}
                       />
                     </div>
                   </a>
@@ -357,7 +360,7 @@ function SectionCommentsAreaSmall() {
                         <Media
                           alt="..."
                           object
-                          src={require("assets/img/faces/erik-lucatero-2.jpg")}
+                          src={asset2}
                         />
                       </div>
                     </a>

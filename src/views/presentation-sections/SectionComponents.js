@@ -1,3 +1,10 @@
+import asset0 from "assets/img/presentation-page/laptop-basic.png";
+import asset1 from "assets/img/presentation-page/table.jpg";
+import asset2 from "assets/img/presentation-page/share-btn.png";
+import asset3 from "assets/img/presentation-page/coloured-card-with-btn.png";
+import asset4 from "assets/img/presentation-page/coloured-card.png";
+import asset5 from "assets/img/presentation-page/social-row.png";
+import asset6 from "assets/img/presentation-page/pin-btn.png";
 import React from "react";
 
 // reactstrap components
@@ -15,37 +22,37 @@ function SectionComponents() {
               <img
                 alt="..."
                 className="components-macbook"
-                src={require("assets/img/presentation-page/laptop-basic.png")}
+                src={asset0}
               />
               <img
                 alt="..."
                 className="table-img"
-                src={require("assets/img/presentation-page/table.jpg")}
+                src={asset1}
               />
               <img
                 alt="..."
                 className="share-btn-img"
-                src={require("assets/img/presentation-page/share-btn.png")}
+                src={asset2}
               />
               <img
                 alt="..."
                 className="coloured-card-btn-img"
-                src={require("assets/img/presentation-page/coloured-card-with-btn.png")}
+                src={asset3}
               />
               <img
                 alt="..."
                 className="coloured-card-img"
-                src={require("assets/img/presentation-page/coloured-card.png")}
+                src={asset4}
               />
               <img
                 alt="..."
                 className="social-img"
-                src={require("assets/img/presentation-page/social-row.png")}
+                src={asset5}
               />
               <img
                 alt="..."
                 className="pin-btn-img"
-                src={require("assets/img/presentation-page/pin-btn.png")}
+                src={asset6}
               />
             </div>
           </Col>

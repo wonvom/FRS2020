@@ -1,3 +1,6 @@
+import asset0 from "assets/img/sports/Worldcup.jpeg";
+import asset1 from "assets/img/sports/OakValleySnowPark.jpg";
+import asset2 from "assets/img/sports/JungmunGolfClub.png";
 import React from "react";
 
 // reactstrap components
@@ -96,7 +99,7 @@ function BlogPosts() {
                           <img
                             alt="..."
                             className="img img-raised"
-                            src={require("assets/img/sports/Worldcup.jpeg")}
+                            src={asset0}
                           />
                         </a>
                         <p className="image-thumb">Photo by Visit Seoul</p>
@@ -168,7 +171,7 @@ function BlogPosts() {
                           <img
                             alt="..."
                             className="img img-raised"
-                            src={require("assets/img/sports/OakValleySnowPark.jpg")}
+                            src={asset1}
                           />
                           <p className="image-thumb">Photo by Oak Valley</p>
                         </a>
@@ -226,7 +229,7 @@ function BlogPosts() {
                         <img
                           alt="..."
                           className="img img-raised"
-                          src={require("assets/img/sports/JungmunGolfClub.png")}
+                          src={asset2}
                         />
                         <p className="image-thumb">Photo by 072 GOLF</p>
                       </a>

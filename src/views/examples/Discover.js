@@ -1,3 +1,19 @@
+import asset0 from "assets/img/sections/pavel-kosov.jpg";
+import asset1 from "assets/img/faces/joe-gardner-2.jpg";
+import asset2 from "assets/img/sections/por7o.jpg";
+import asset3 from "assets/img/faces/erik-lucatero-2.jpg";
+import asset4 from "assets/img/sections/vincent-versluis.jpg";
+import asset5 from "assets/img/chet_faker_2.jpg";
+import asset6 from "assets/img/sections/ilya-yakover.jpg";
+import asset7 from "assets/img/faces/ayo-ogunseinde-2.jpg";
+import asset8 from "assets/img/sections/miguel-perales.jpg";
+import asset9 from "assets/img/faces/clem-onojeghuo-2.jpg";
+import asset10 from "assets/img/sections/neill-kumar.jpg";
+import asset11 from "assets/img/flume.jpg";
+import asset12 from "assets/img/sections/john-towner.jpg";
+import asset13 from "assets/img/placeholder.jpg";
+import asset14 from "assets/img/sections/leonard-cotte.jpg";
+import asset15 from "assets/img/sections/anders-jilden.jpg";
 import React from "react";
 
 // reactstrap components
@@ -66,7 +82,7 @@ function Discover() {
                           <img
                             alt="..."
                             className="img-rounded img-responsive"
-                            src={require("assets/img/sections/pavel-kosov.jpg")}
+                            src={asset0}
                           />
                         </a>
                         <CardBody className="details-center">
@@ -75,7 +91,7 @@ function Discover() {
                               <img
                                 alt="..."
                                 className="img-circle img-no-padding img-responsive"
-                                src={require("assets/img/faces/joe-gardner-2.jpg")}
+                                src={asset1}
                               />
                               <div className="text">
                                 <span className="name">Jane Doe</span>
@@ -94,7 +110,7 @@ function Discover() {
                           <img
                             alt="..."
                             className="img-rounded img-responsive"
-                            src={require("assets/img/sections/por7o.jpg")}
+                            src={asset2}
                           />
                         </a>
                         <CardBody className="details-center">
@@ -103,7 +119,7 @@ function Discover() {
                               <img
                                 alt="..."
                                 className="img-circle img-no-padding img-responsive"
-                                src={require("assets/img/faces/erik-lucatero-2.jpg")}
+                                src={asset3}
                               />
                               <div className="text">
                                 <span className="name">Tom Hanks</span>
@@ -122,7 +138,7 @@ function Discover() {
                           <img
                             alt="..."
                             className="img-rounded img-responsive"
-                            src={require("assets/img/sections/vincent-versluis.jpg")}
+                            src={asset4}
                           />
                         </a>
                         <CardBody className="details-center">
@@ -131,7 +147,7 @@ function Discover() {
                               <img
                                 alt="..."
                                 className="img-circle img-no-padding img-responsive"
-                                src={require("assets/img/chet_faker_2.jpg")}
+                                src={asset5}
                               />
                               <div className="text">
                                 <span className="name">Chet Faker</span>
@@ -152,7 +168,7 @@ function Discover() {
                           <img
                             alt="..."
                             className="img-rounded img-responsive"
-                            src={require("assets/img/sections/ilya-yakover.jpg")}
+                            src={asset6}
                           />
                         </a>
                         <CardBody className="details-center">
@@ -161,7 +177,7 @@ function Discover() {
                               <img
                                 alt="..."
                                 className="img-circle img-no-padding img-responsive"
-                                src={require("assets/img/faces/ayo-ogunseinde-2.jpg")}
+                                src={asset7}
                               />
                               <div className="text">
                                 <span className="name">Tom Hank</span>
@@ -180,7 +196,7 @@ function Discover() {
                           <img
                             alt="..."
                             className="img-rounded img-responsive"
-                            src={require("assets/img/sections/miguel-perales.jpg")}
+                            src={asset8}
                           />
                         </a>
                         <CardBody className="details-center">
@@ -189,7 +205,7 @@ function Discover() {
                               <img
                                 alt="..."
                                 className="img-circle img-no-padding img-responsive"
-                                src={require("assets/img/faces/clem-onojeghuo-2.jpg")}
+                                src={asset9}
                               />
                               <div className="text">
                                 <span className="name">Tom Banks</span>
@@ -208,7 +224,7 @@ function Discover() {
                           <img
                             alt="..."
                             className="img-rounded img-responsive"
-                            src={require("assets/img/sections/neill-kumar.jpg")}
+                            src={asset10}
                           />
                         </a>
                         <CardBody className="details-center">
@@ -217,7 +233,7 @@ function Discover() {
                               <img
                                 alt="..."
                                 className="img-circle img-no-padding img-responsive"
-                                src={require("assets/img/flume.jpg")}
+                                src={asset11}
                               />
                               <div className="text">
                                 <span className="name">Flume</span>
@@ -238,7 +254,7 @@ function Discover() {
                           <img
                             alt="..."
                             className="img-rounded img-responsive"
-                            src={require("assets/img/sections/john-towner.jpg")}
+                            src={asset12}
                           />
                         </a>
                         <CardBody className="details-center">
@@ -247,7 +263,7 @@ function Discover() {
                               <img
                                 alt="..."
                                 className="img-circle img-no-padding img-responsive"
-                                src={require("assets/img/placeholder.jpg")}
+                                src={asset13}
                               />
                               <div className="text">
                                 <span className="name">Tom Hanks</span>
@@ -266,7 +282,7 @@ function Discover() {
                           <img
                             alt="..."
                             className="img-rounded img-responsive"
-                            src={require("assets/img/sections/leonard-cotte.jpg")}
+                            src={asset14}
                           />
                         </a>
                         <CardBody className="details-center">
@@ -275,7 +291,7 @@ function Discover() {
                               <img
                                 alt="..."
                                 className="img-circle img-no-padding img-responsive"
-                                src={require("assets/img/placeholder.jpg")}
+                                src={asset13}
                               />
                               <div className="text">
                                 <span className="name">Banks</span>
@@ -294,7 +310,7 @@ function Discover() {
                           <img
                             alt="..."
                             className="img-rounded img-responsive"
-                            src={require("assets/img/sections/anders-jilden.jpg")}
+                            src={asset15}
                           />
                         </a>
                         <CardBody className="details-center">
@@ -303,7 +319,7 @@ function Discover() {
                               <img
                                 alt="..."
                                 className="img-circle img-no-padding img-responsive"
-                                src={require("assets/img/faces/erik-lucatero-2.jpg")}
+                                src={asset3}
                               />
                               <div className="text">
                                 <span className="name">Tom Hanks</span>

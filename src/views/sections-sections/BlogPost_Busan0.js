@@ -1,3 +1,12 @@
+import asset0 from "assets/img/eat/Hannyang Jokbal.jpg";
+import asset1 from "assets/img/eat/Hannyang Jokbal-2.jpg";
+import asset2 from "assets/img/eat/Hannyang Jokbal-3.jpg";
+import asset3 from "assets/img/eat/HalmaeGayaMilmyeon.jpg";
+import asset4 from "assets/img/eat/HalmaeGayaMilmyeon-2.jpg";
+import asset5 from "assets/img/eat/HalmaeGayaMilmyeon-3.jpg";
+import asset6 from "assets/img/eat/NampoSamgyetang.jpg";
+import asset7 from "assets/img/eat/NampoSamgyetang-2.jpg";
+import asset8 from "assets/img/eat/NampoSamgyetang-3.jpg";
 import React from "react";
 
 // reactstrap components
@@ -56,7 +65,7 @@ function BlogPost() {
                       style={{
                         backgroundImage:
                           "url(" +
-                          require("assets/img/eat/Hannyang Jokbal.jpg") +
+                          asset0 +
                           ")"
                       }}
                     />
@@ -94,7 +103,7 @@ function BlogPost() {
                             style={{
                               backgroundImage:
                                 "url(" +
-                                require("assets/img/eat/Hannyang Jokbal-2.jpg") +
+                                asset1 +
                                 ")"
                             }}
                           />
@@ -108,7 +117,7 @@ function BlogPost() {
                             style={{
                               backgroundImage:
                                 "url(" +
-                                require("assets/img/eat/Hannyang Jokbal-3.jpg") +
+                                asset2 +
                                 ")"
                             }}
                           />
@@ -148,7 +157,7 @@ function BlogPost() {
                       style={{
                         backgroundImage:
                           "url(" +
-                          require("assets/img/eat/HalmaeGayaMilmyeon.jpg") +
+                          asset3 +
                           ")"
                       }}
                     />
@@ -183,7 +192,7 @@ function BlogPost() {
                             style={{
                               backgroundImage:
                                 "url(" +
-                                require("assets/img/eat/HalmaeGayaMilmyeon-2.jpg") +
+                                asset4 +
                                 ")"
                             }}
                           />
@@ -197,7 +206,7 @@ function BlogPost() {
                             style={{
                               backgroundImage:
                                 "url(" +
-                                require("assets/img/eat/HalmaeGayaMilmyeon-3.jpg") +
+                                asset5 +
                                 ")"
                             }}
                           />
@@ -236,7 +245,7 @@ function BlogPost() {
                       style={{
                         backgroundImage:
                           "url(" +
-                          require("assets/img/eat/NampoSamgyetang.jpg") +
+                          asset6 +
                           ")"
                       }}
                     />
@@ -269,7 +278,7 @@ function BlogPost() {
                             style={{
                               backgroundImage:
                                 "url(" +
-                                require("assets/img/eat/NampoSamgyetang-2.jpg") +
+                                asset7 +
                                 ")"
                             }}
                           />
@@ -283,7 +292,7 @@ function BlogPost() {
                             style={{
                               backgroundImage:
                                 "url(" +
-                                require("assets/img/eat/NampoSamgyetang-3.jpg") +
+                                asset8 +
                                 ")"
                             }}
                           />

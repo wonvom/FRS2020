@@ -1,3 +1,6 @@
+import asset0 from "assets/img/culture/Gyeongbokgung.jpeg";
+import asset1 from "assets/img/culture/Gwanghwamun.jpg";
+import asset2 from "assets/img/culture/BukchonHanokVillage.jpg";
 import React from "react";
 
 // reactstrap components
@@ -97,7 +100,7 @@ function BlogPosts() {
                           <img
                             alt="..."
                             className="img img-raised"
-                            src={require("assets/img/culture/Gyeongbokgung.jpeg")}
+                            src={asset0}
                           />
                         </a>
                         <p className="image-thumb">Photo by Visit Seoul</p>
@@ -152,7 +155,7 @@ function BlogPosts() {
                           <img
                             alt="..."
                             className="img img-raised"
-                            src={require("assets/img/culture/Gwanghwamun.jpg")}
+                            src={asset1}
                           />
                           <p className="image-thumb">Photo by Visit Seoul</p>
                         </a>
@@ -215,7 +218,7 @@ function BlogPosts() {
                         <img
                           alt="..."
                           className="img img-raised"
-                          src={require("assets/img/culture/BukchonHanokVillage.jpg")}
+                          src={asset2}
                         />
                         <p className="image-thumb">Photo by Visit Seoul</p>
                       </a>

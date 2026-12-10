@@ -1,3 +1,22 @@
+import asset0 from "assets/img/presentation-page/examples/twitter.png";
+import asset1 from "assets/img/presentation-page/examples/422.png";
+import asset2 from "assets/img/presentation-page/examples/discover.png";
+import asset3 from "assets/img/presentation-page/examples/login-page.png";
+import asset4 from "assets/img/presentation-page/examples/blog-post.png";
+import asset5 from "assets/img/presentation-page/examples/settings.png";
+import asset6 from "assets/img/presentation-page/examples/register.png";
+import asset7 from "assets/img/presentation-page/examples/profile.png";
+import asset8 from "assets/img/presentation-page/examples/product.png";
+import asset9 from "assets/img/presentation-page/examples/contact-us.png";
+import asset10 from "assets/img/presentation-page/examples/search.png";
+import asset11 from "assets/img/presentation-page/examples/404.png";
+import asset12 from "assets/img/presentation-page/examples/add-product.png";
+import asset13 from "assets/img/presentation-page/examples/about-us.png";
+import asset14 from "assets/img/presentation-page/examples/blog-posts.png";
+import asset15 from "assets/img/presentation-page/examples/500.png";
+import asset16 from "assets/img/presentation-page/examples/landing.png";
+import asset17 from "assets/img/presentation-page/examples/ecommerce.png";
+import asset18 from "assets/img/presentation-page/examples/more-brown.png";
 import React from "react";
 import { Link } from "react-router-dom";
 // reactstrap components
@@ -28,7 +47,7 @@ function SectionExamples() {
                 <Link to="/twitter-redesign" target="_blank">
                   <img
                     alt="..."
-                    src={require("assets/img/presentation-page/examples/twitter.png")}
+                    src={asset0}
                   />
                 </Link>
               </Card>
@@ -37,7 +56,7 @@ function SectionExamples() {
                 <Link to="/error-422" target="_blank">
                   <img
                     alt="..."
-                    src={require("assets/img/presentation-page/examples/422.png")}
+                    src={asset1}
                   />
                 </Link>
               </Card>
@@ -46,7 +65,7 @@ function SectionExamples() {
                 <Link to="/discover" target="_blank">
                   <img
                     alt="..."
-                    src={require("assets/img/presentation-page/examples/discover.png")}
+                    src={asset2}
                   />
                 </Link>
               </Card>
@@ -55,7 +74,7 @@ function SectionExamples() {
                 <Link to="/login-page" target="_blank">
                   <img
                     alt="..."
-                    src={require("assets/img/presentation-page/examples/login-page.png")}
+                    src={asset3}
                   />
                 </Link>
               </Card>
@@ -64,7 +83,7 @@ function SectionExamples() {
                 <Link to="/blog-post" target="_blank">
                   <img
                     alt="..."
-                    src={require("assets/img/presentation-page/examples/blog-post.png")}
+                    src={asset4}
                   />
                 </Link>
               </Card>
@@ -73,7 +92,7 @@ function SectionExamples() {
                 <Link to="/settings" target="_blank">
                   <img
                     alt="..."
-                    src={require("assets/img/presentation-page/examples/settings.png")}
+                    src={asset5}
                   />
                 </Link>
               </Card>
@@ -84,7 +103,7 @@ function SectionExamples() {
                 <Link to="/register-page" target="_blank">
                   <img
                     alt="..."
-                    src={require("assets/img/presentation-page/examples/register.png")}
+                    src={asset6}
                   />
                 </Link>
               </Card>
@@ -93,7 +112,7 @@ function SectionExamples() {
                 <Link to="/profile-page" target="_blank">
                   <img
                     alt="..."
-                    src={require("assets/img/presentation-page/examples/profile.png")}
+                    src={asset7}
                   />
                 </Link>
               </Card>
@@ -102,7 +121,7 @@ function SectionExamples() {
                 <Link to="/product-page" target="_blank">
                   <img
                     alt="..."
-                    src={require("assets/img/presentation-page/examples/product.png")}
+                    src={asset8}
                   />
                 </Link>
               </Card>
@@ -111,7 +130,7 @@ function SectionExamples() {
                 <Link to="/contact-us" target="_blank">
                   <img
                     alt="..."
-                    src={require("assets/img/presentation-page/examples/contact-us.png")}
+                    src={asset9}
                   />
                 </Link>
               </Card>
@@ -120,7 +139,7 @@ function SectionExamples() {
                 <Link to="/search-with-sidebar" target="_blank">
                   <img
                     alt="..."
-                    src={require("assets/img/presentation-page/examples/search.png")}
+                    src={asset10}
                   />
                 </Link>
               </Card>
@@ -129,7 +148,7 @@ function SectionExamples() {
                 <Link to="/error-404" target="_blank">
                   <img
                     alt="..."
-                    src={require("assets/img/presentation-page/examples/404.png")}
+                    src={asset11}
                   />
                 </Link>
               </Card>
@@ -138,7 +157,7 @@ function SectionExamples() {
                 <Link to="/add-product" target="_blank">
                   <img
                     alt="..."
-                    src={require("assets/img/presentation-page/examples/add-product.png")}
+                    src={asset12}
                   />
                 </Link>
               </Card>
@@ -147,7 +166,7 @@ function SectionExamples() {
                 <Link to="/about-us" target="_blank">
                   <img
                     alt="..."
-                    src={require("assets/img/presentation-page/examples/about-us.png")}
+                    src={asset13}
                   />
                 </Link>
               </Card>
@@ -158,7 +177,7 @@ function SectionExamples() {
                 <Link to="/blog-posts" target="_blank">
                   <img
                     alt="..."
-                    src={require("assets/img/presentation-page/examples/blog-posts.png")}
+                    src={asset14}
                   />
                 </Link>
               </Card>
@@ -167,7 +186,7 @@ function SectionExamples() {
                 <Link to="/error-500" target="_blank">
                   <img
                     alt="..."
-                    src={require("assets/img/presentation-page/examples/500.png")}
+                    src={asset15}
                   />
                 </Link>
               </Card>
@@ -176,7 +195,7 @@ function SectionExamples() {
                 <Link to="/landing-page" target="_blank">
                   <img
                     alt="..."
-                    src={require("assets/img/presentation-page/examples/landing.png")}
+                    src={asset16}
                   />
                 </Link>
               </Card>
@@ -185,14 +204,14 @@ function SectionExamples() {
                 <Link to="/e-commerce" target="_blank">
                   <img
                     alt="..."
-                    src={require("assets/img/presentation-page/examples/ecommerce.png")}
+                    src={asset17}
                   />
                 </Link>
               </Card>
               <Card className="card-image">
                 <img
                   alt="..."
-                  src={require("assets/img/presentation-page/examples/more-brown.png")}
+                  src={asset18}
                 />
               </Card>
             </Col>

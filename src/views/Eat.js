@@ -1,3 +1,6 @@
+import asset0 from "assets/img/eat/TosokchonSamgyetang.jpg";
+import asset1 from "assets/img/eat/MyeongdongKyoja.jpg";
+import asset2 from "assets/img/eat/Passion5.jpeg";
 import React from "react";
 
 // reactstrap components
@@ -96,7 +99,7 @@ function BlogPosts() {
                           <img
                             alt="..."
                             className="img img-raised"
-                            src={require("assets/img/eat/TosokchonSamgyetang.jpg")}
+                            src={asset0}
                           />
                         </a>
                         <p className="image-thumb">Photo by Menupan.com</p>
@@ -158,7 +161,7 @@ function BlogPosts() {
                           <img
                             alt="..."
                             className="img img-raised"
-                            src={require("assets/img/eat/MyeongdongKyoja.jpg")}
+                            src={asset1}
                           />
                           <p className="image-thumb">Photo by Siksin.com</p>
                         </a>
@@ -221,7 +224,7 @@ function BlogPosts() {
                         <img
                           alt="..."
                           className="img img-raised"
-                          src={require("assets/img/eat/Passion5.jpeg")}
+                          src={asset2}
                         />
                         <p className="image-thumb">Photo by Hello Sunshine</p>
                       </a>

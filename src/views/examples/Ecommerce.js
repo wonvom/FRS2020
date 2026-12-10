@@ -1,3 +1,15 @@
+import asset0 from "assets/img/ecommerce/balmain_5.jpg";
+import asset1 from "assets/img/ecommerce/balmain_3.jpg";
+import asset2 from "assets/img/ecommerce/balmain_4.jpg";
+import asset3 from "assets/img/ecommerce/balmain_1.jpg";
+import asset4 from "assets/img/ecommerce/balmain_2.jpg";
+import asset5 from "assets/img/ecommerce/balmain_8.jpg";
+import asset6 from "assets/img/sections/miguel-perales.jpg";
+import asset7 from "assets/img/faces/ayo-ogunseinde-2.jpg";
+import asset8 from "assets/img/sections/roger-keller.jpg";
+import asset9 from "assets/img/faces/kaci-baum-2.jpg";
+import asset10 from "assets/img/sections/joshua-earlesz.jpg";
+import asset11 from "assets/img/faces/erik-lucatero-2.jpg";
 import React from "react";
 // plugin that creates slider
 import Slider from "nouislider";
@@ -64,7 +76,7 @@ function Ecommerce() {
                       <img
                         alt="..."
                         className="img-rounded img-responsive"
-                        src={require("assets/img/ecommerce/balmain_5.jpg")}
+                        src={asset0}
                       />
                     </a>
                     <CardBody>
@@ -90,7 +102,7 @@ function Ecommerce() {
                       <img
                         alt="..."
                         className="img-rounded img-responsive"
-                        src={require("assets/img/ecommerce/balmain_3.jpg")}
+                        src={asset1}
                       />
                     </a>
                     <CardBody>
@@ -116,7 +128,7 @@ function Ecommerce() {
                       <img
                         alt="..."
                         className="img-rounded img-responsive"
-                        src={require("assets/img/ecommerce/balmain_4.jpg")}
+                        src={asset2}
                       />
                     </a>
                     <CardBody>
@@ -463,7 +475,7 @@ function Ecommerce() {
                             <img
                               alt="..."
                               className="img-rounded img-responsive"
-                              src={require("assets/img/ecommerce/balmain_1.jpg")}
+                              src={asset3}
                             />
                           </a>
                           <CardBody>
@@ -487,7 +499,7 @@ function Ecommerce() {
                             <img
                               alt="..."
                               className="img-rounded img-responsive"
-                              src={require("assets/img/ecommerce/balmain_2.jpg")}
+                              src={asset4}
                             />
                           </a>
                           <CardBody>
@@ -511,7 +523,7 @@ function Ecommerce() {
                             <img
                               alt="..."
                               className="img-rounded img-responsive"
-                              src={require("assets/img/ecommerce/balmain_2.jpg")}
+                              src={asset4}
                             />
                           </a>
                           <CardBody>
@@ -537,7 +549,7 @@ function Ecommerce() {
                             <img
                               alt="..."
                               className="img-rounded img-responsive"
-                              src={require("assets/img/ecommerce/balmain_2.jpg")}
+                              src={asset4}
                             />
                           </a>
                           <CardBody>
@@ -561,7 +573,7 @@ function Ecommerce() {
                             <img
                               alt="..."
                               className="img-rounded img-responsive"
-                              src={require("assets/img/ecommerce/balmain_8.jpg")}
+                              src={asset5}
                             />
                           </a>
                           <CardBody>
@@ -585,7 +597,7 @@ function Ecommerce() {
                             <img
                               alt="..."
                               className="img-rounded img-responsive"
-                              src={require("assets/img/ecommerce/balmain_8.jpg")}
+                              src={asset5}
                             />
                           </a>
                           <CardBody>
@@ -633,7 +645,7 @@ function Ecommerce() {
                       <img
                         alt="..."
                         className="img img-raised"
-                        src={require("assets/img/sections/miguel-perales.jpg")}
+                        src={asset6}
                       />
                     </a>
                   </div>
@@ -656,7 +668,7 @@ function Ecommerce() {
                           <img
                             alt="..."
                             className="avatar img-raised mr-2"
-                            src={require("assets/img/faces/ayo-ogunseinde-2.jpg")}
+                            src={asset7}
                           />
                           <span>Mike John</span>
                         </a>
@@ -675,7 +687,7 @@ function Ecommerce() {
                       <img
                         alt="..."
                         className="img img-raised"
-                        src={require("assets/img/sections/roger-keller.jpg")}
+                        src={asset8}
                       />
                     </a>
                   </div>
@@ -698,7 +710,7 @@ function Ecommerce() {
                           <img
                             alt="..."
                             className="avatar img-raised mr-2"
-                            src={require("assets/img/faces/kaci-baum-2.jpg")}
+                            src={asset9}
                           />
                           <span>Nickie Kelly</span>
                         </a>
@@ -717,7 +729,7 @@ function Ecommerce() {
                       <img
                         alt="..."
                         className="img img-raised"
-                        src={require("assets/img/sections/joshua-earlesz.jpg")}
+                        src={asset10}
                       />
                     </a>
                   </div>
@@ -743,7 +755,7 @@ function Ecommerce() {
                           <img
                             alt="..."
                             className="avatar img-raised mr-2"
-                            src={require("assets/img/faces/erik-lucatero-2.jpg")}
+                            src={asset11}
                           />
                           <span>Mike John</span>
                         </a>

@@ -1,3 +1,4 @@
+import asset0 from "assets/img/sections/the-how-photographer.jpg";
 import React from "react";
 
 // reactstrap components
@@ -24,7 +25,7 @@ function Error500() {
         style={{
           backgroundImage:
             "url(" +
-            require("assets/img/sections/the-how-photographer.jpg") +
+            asset0 +
             ")"
         }}
       >

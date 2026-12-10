@@ -1,3 +1,6 @@
+import asset0 from "assets/img/tables/agenda.png";
+import asset1 from "assets/img/tables/stylus.jpg";
+import asset2 from "assets/img/tables/evernote.png";
 import React from "react";
 
 // reactstrap components
@@ -483,7 +486,7 @@ function SectionTables() {
                       <div className="img-container">
                         <img
                           alt="..."
-                          src={require("assets/img/tables/agenda.png")}
+                          src={asset0}
                         />
                       </div>
                     </td>
@@ -527,7 +530,7 @@ function SectionTables() {
                       <div className="img-container">
                         <img
                           alt="..."
-                          src={require("assets/img/tables/stylus.jpg")}
+                          src={asset1}
                         />
                       </div>
                     </td>
@@ -571,7 +574,7 @@ function SectionTables() {
                       <div className="img-container">
                         <img
                           alt="..."
-                          src={require("assets/img/tables/evernote.png")}
+                          src={asset2}
                         />
                       </div>
                     </td>

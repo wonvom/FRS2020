@@ -1,3 +1,6 @@
+import asset0 from "assets/img/faces/clem-onojeghuo-3.jpg";
+import asset1 from "assets/img/faces/joe-gardner-2.jpg";
+import asset2 from "assets/img/faces/erik-lucatero-2.jpg";
 import React from "react";
 
 // reactstrap components
@@ -161,7 +164,7 @@ function LandingPage() {
                     <a href="#pablo" onClick={e => e.preventDefault()}>
                       <img
                         alt="..."
-                        src={require("assets/img/faces/clem-onojeghuo-3.jpg")}
+                        src={asset0}
                       />
                     </a>
                   </div>
@@ -214,7 +217,7 @@ function LandingPage() {
                     <a href="#pablo" onClick={e => e.preventDefault()}>
                       <img
                         alt="..."
-                        src={require("assets/img/faces/joe-gardner-2.jpg")}
+                        src={asset1}
                       />
                     </a>
                   </div>
@@ -266,7 +269,7 @@ function LandingPage() {
                     <a href="#pablo" onClick={e => e.preventDefault()}>
                       <img
                         alt="..."
-                        src={require("assets/img/faces/erik-lucatero-2.jpg")}
+                        src={asset2}
                       />
                     </a>
                   </div>

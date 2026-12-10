@@ -1,3 +1,13 @@
+import asset0 from "assets/img/sections/daniel-olahs.jpg";
+import asset1 from "assets/img/sections/sebastien-gabrieles.jpg";
+import asset2 from "assets/img/sections/john-towner.jpg";
+import asset3 from "assets/img/faces/kaci-baum-2.jpg";
+import asset4 from "assets/img/faces/clem-onojeghuo-3.jpg";
+import asset5 from "assets/img/faces/clem-onojeghuo-2.jpg";
+import asset6 from "assets/img/faces/joe-gardner-2.jpg";
+import asset7 from "assets/img/sections/damir-bosnjak.jpg";
+import asset8 from "assets/img/sections/por7o.jpg";
+import asset9 from "assets/img/sections/jeff-sheldon.jpg";
 import React from "react";
 
 // reactstrap components
@@ -55,7 +65,7 @@ function BlogPost() {
                       style={{
                         backgroundImage:
                           "url(" +
-                          require("assets/img/sections/daniel-olahs.jpg") +
+                          asset0 +
                           ")"
                       }}
                     />
@@ -103,7 +113,7 @@ function BlogPost() {
                             style={{
                               backgroundImage:
                                 "url(" +
-                                require("assets/img/sections/sebastien-gabrieles.jpg") +
+                                asset1 +
                                 ")"
                             }}
                           />
@@ -117,7 +127,7 @@ function BlogPost() {
                             style={{
                               backgroundImage:
                                 "url(" +
-                                require("assets/img/sections/john-towner.jpg") +
+                                asset2 +
                                 ")"
                             }}
                           />
@@ -224,7 +234,7 @@ function BlogPost() {
                             <Media
                               alt="..."
                               object
-                              src={require("assets/img/faces/kaci-baum-2.jpg")}
+                              src={asset3}
                             />
                           </div>
                         </a>
@@ -263,7 +273,7 @@ function BlogPost() {
                               <Media
                                 alt="..."
                                 object
-                                src={require("assets/img/faces/clem-onojeghuo-3.jpg")}
+                                src={asset4}
                               />
                             </div>
                           </a>
@@ -298,7 +308,7 @@ function BlogPost() {
                                   <Media
                                     alt="..."
                                     object
-                                    src={require("assets/img/faces/clem-onojeghuo-2.jpg")}
+                                    src={asset5}
                                   />
                                 </div>
                               </a>
@@ -343,7 +353,7 @@ function BlogPost() {
                               <Media
                                 alt="..."
                                 object
-                                src={require("assets/img/faces/joe-gardner-2.jpg")}
+                                src={asset6}
                               />
                             </div>
                           </a>
@@ -388,7 +398,7 @@ function BlogPost() {
                           <img
                             alt="..."
                             className="img-rounded img-responsive"
-                            src={require("assets/img/sections/damir-bosnjak.jpg")}
+                            src={asset7}
                           />
                         </a>
                         <p className="blog-title">
@@ -400,7 +410,7 @@ function BlogPost() {
                           <img
                             alt="..."
                             className="img-rounded img-responsive"
-                            src={require("assets/img/sections/por7o.jpg")}
+                            src={asset8}
                           />
                         </a>
                         <p className="blog-title">Top Events This Month</p>
@@ -410,7 +420,7 @@ function BlogPost() {
                           <img
                             alt="..."
                             className="img-rounded img-responsive"
-                            src={require("assets/img/sections/jeff-sheldon.jpg")}
+                            src={asset9}
                           />
                         </a>
                         <p className="blog-title">

@@ -1,3 +1,12 @@
+import asset0 from "assets/img/location/daegu-modernhistory-1.jpg";
+import asset1 from "assets/img/location/daegu-modernhistory-2.jpg";
+import asset2 from "assets/img/location/daegu-modernhistory-3.jpg";
+import asset3 from "assets/img/location/daegu-gukchaebosang-1.jpg";
+import asset4 from "assets/img/location/daegu-gukchaebosang-2.jpg";
+import asset5 from "assets/img/location/daegu-gukchaebosang-3.jpg";
+import asset6 from "assets/img/location/daegu-seomunmarket-1.jpg";
+import asset7 from "assets/img/location/daegu-seomunmarket-2.jpg";
+import asset8 from "assets/img/location/daegu-seomunmarket-3.jpg";
 import React from "react";
 
 // reactstrap components
@@ -55,7 +64,7 @@ function BlogPost() {
                       style={{
                         backgroundImage:
                           "url(" +
-                          require("assets/img/location/daegu-modernhistory-1.jpg") +
+                          asset0 +
                           ")"
                       }}
                     />
@@ -89,7 +98,7 @@ function BlogPost() {
                             style={{
                               backgroundImage:
                                 "url(" +
-                                require("assets/img/location/daegu-modernhistory-2.jpg") +
+                                asset1 +
                                 ")"
                             }}
                           />
@@ -103,7 +112,7 @@ function BlogPost() {
                             style={{
                               backgroundImage:
                                 "url(" +
-                                require("assets/img/location/daegu-modernhistory-3.jpg") +
+                                asset2 +
                                 ")"
                             }}
                           />
@@ -143,7 +152,7 @@ function BlogPost() {
                       style={{
                         backgroundImage:
                           "url(" +
-                          require("assets/img/location/daegu-gukchaebosang-1.jpg") +
+                          asset3 +
                           ")"
                       }}
                     />
@@ -195,7 +204,7 @@ function BlogPost() {
                             style={{
                               backgroundImage:
                                 "url(" +
-                                require("assets/img/location/daegu-gukchaebosang-2.jpg") +
+                                asset4 +
                                 ")"
                             }}
                           />
@@ -209,7 +218,7 @@ function BlogPost() {
                             style={{
                               backgroundImage:
                                 "url(" +
-                                require("assets/img/location/daegu-gukchaebosang-3.jpg") +
+                                asset5 +
                                 ")"
                             }}
                           />
@@ -251,7 +260,7 @@ function BlogPost() {
                       style={{
                         backgroundImage:
                           "url(" +
-                          require("assets/img/location/daegu-seomunmarket-1.jpg") +
+                          asset6 +
                           ")"
                       }}
                     />
@@ -298,7 +307,7 @@ function BlogPost() {
                             style={{
                               backgroundImage:
                                 "url(" +
-                                require("assets/img/location/daegu-seomunmarket-2.jpg") +
+                                asset7 +
                                 ")"
                             }}
                           />
@@ -312,7 +321,7 @@ function BlogPost() {
                             style={{
                               backgroundImage:
                                 "url(" +
-                                require("assets/img/location/daegu-seomunmarket-3.jpg") +
+                                asset8 +
                                 ")"
                             }}
                           />

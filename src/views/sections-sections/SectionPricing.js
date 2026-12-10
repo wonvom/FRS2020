@@ -1,3 +1,7 @@
+import asset0 from "assets/img/sections/daniel-olahh.jpg";
+import asset1 from "assets/img/sections/forest-bg.jpg";
+import asset2 from "assets/img/sections/anders-jilden.jpg";
+import asset3 from "assets/img/sections/daniel-olahs.jpg";
 import React from "react";
 
 // reactstrap components
@@ -201,7 +205,7 @@ function SectionPricing() {
                   style={{
                     backgroundImage:
                       "url(" +
-                      require("assets/img/sections/daniel-olahh.jpg") +
+                      asset0 +
                       ")"
                   }}
                 >
@@ -242,7 +246,7 @@ function SectionPricing() {
                   style={{
                     backgroundImage:
                       "url(" +
-                      require("assets/img/sections/forest-bg.jpg") +
+                      asset1 +
                       ")"
                   }}
                 >
@@ -284,7 +288,7 @@ function SectionPricing() {
                   style={{
                     backgroundImage:
                       "url(" +
-                      require("assets/img/sections/anders-jilden.jpg") +
+                      asset2 +
                       ")"
                   }}
                 >
@@ -328,7 +332,7 @@ function SectionPricing() {
           className="pricing-3 section-image"
           style={{
             backgroundImage:
-              "url(" + require("assets/img/sections/daniel-olahs.jpg") + ")"
+              "url(" + asset3 + ")"
           }}
         >
           <Container>

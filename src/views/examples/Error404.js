@@ -1,3 +1,4 @@
+import asset0 from "assets/img/sections/martin-knize.jpg";
 import React from "react";
 
 // reactstrap components
@@ -23,7 +24,7 @@ function Error404() {
         className="background-img"
         style={{
           backgroundImage:
-            "url(" + require("assets/img/sections/martin-knize.jpg") + ")"
+            "url(" + asset0 + ")"
         }}
       >
         <div className="filter" />

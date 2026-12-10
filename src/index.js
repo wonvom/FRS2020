@@ -67,7 +67,12 @@ import Sports from "views/Sports.js";
 import Eat from "views/Eat.js";
 import Healing from "views/Healing.js";
 
-// others
+// Clear plaintext passwords left by older versions of the demo.
+try {
+  window.localStorage.removeItem("password");
+} catch {
+  // Storage can be disabled by the browser.
+}
 
 ReactDOM.render(
   <BrowserRouter>

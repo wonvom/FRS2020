@@ -1,3 +1,11 @@
+import asset0 from "assets/img/rihanna.jpg";
+import asset1 from "assets/img/khaled.jpg";
+import asset2 from "assets/img/khaled_tweet.png";
+import asset3 from "assets/img/rihanna_tweet.jpeg";
+import asset4 from "assets/img/billboard.jpeg";
+import asset5 from "assets/img/chet_faker_1.jpg";
+import asset6 from "assets/img/placeholder.jpg";
+import asset7 from "assets/img/drake.jpg";
 /*eslint-disable*/
 import React from "react";
 
@@ -57,7 +65,7 @@ function TwitterRedesign() {
                   <img
                     alt="..."
                     className="img-circle img-responsive"
-                    src={require("assets/img/rihanna.jpg")}
+                    src={asset0}
                   />
                   <div className="following">
                     <Button
@@ -169,7 +177,7 @@ function TwitterRedesign() {
                               <Media
                                 alt="..."
                                 object
-                                src={require("assets/img/rihanna.jpg")}
+                                src={asset0}
                               />
                             </div>
                           </a>
@@ -294,7 +302,7 @@ function TwitterRedesign() {
                               <Media
                                 alt="..."
                                 object
-                                src={require("assets/img/khaled.jpg")}
+                                src={asset1}
                               />
                             </div>
                             <div className="retweet">
@@ -350,7 +358,7 @@ function TwitterRedesign() {
                                   <img
                                     alt="..."
                                     className="img-rounded img-tweet-link img-responsive"
-                                    src={require("assets/img/khaled_tweet.png")}
+                                    src={asset2}
                                   />
                                 </Col>
                                 <Col md="8">
@@ -477,7 +485,7 @@ function TwitterRedesign() {
                               <Media
                                 alt="..."
                                 object
-                                src={require("assets/img/rihanna.jpg")}
+                                src={asset0}
                               />
                             </div>
                           </a>
@@ -499,7 +507,7 @@ function TwitterRedesign() {
                             <img
                               alt="..."
                               className="img-rounded img-tweet"
-                              src={require("assets/img/rihanna_tweet.jpeg")}
+                              src={asset3}
                             />
                             <div className="media-footer">
                               <Button
@@ -547,7 +555,7 @@ function TwitterRedesign() {
                               <Media
                                 alt="..."
                                 object
-                                src={require("assets/img/rihanna.jpg")}
+                                src={asset0}
                               />
                             </div>
                           </a>
@@ -662,7 +670,7 @@ function TwitterRedesign() {
                               <Media
                                 alt="..."
                                 object
-                                src={require("assets/img/billboard.jpeg")}
+                                src={asset4}
                               />
                             </div>
                             <div className="retweet">
@@ -820,7 +828,7 @@ function TwitterRedesign() {
                                       <img
                                         alt="..."
                                         className="img-circle img-no-padding img-responsive"
-                                        src={require("assets/img/chet_faker_1.jpg")}
+                                        src={asset5}
                                       />
                                     </div>
                                   </Col>
@@ -876,7 +884,7 @@ function TwitterRedesign() {
                                       <img
                                         alt="..."
                                         className="img-circle img-no-padding img-responsive"
-                                        src={require("assets/img/placeholder.jpg")}
+                                        src={asset6}
                                       />
                                     </div>
                                   </Col>
@@ -924,7 +932,7 @@ function TwitterRedesign() {
                                       <img
                                         alt="..."
                                         className="img-circle img-no-padding img-responsive"
-                                        src={require("assets/img/drake.jpg")}
+                                        src={asset7}
                                       />
                                     </div>
                                   </Col>

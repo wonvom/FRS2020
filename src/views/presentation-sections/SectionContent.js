@@ -1,3 +1,6 @@
+import asset0 from "assets/img/presentation-page/ipad-content-2.png";
+import asset1 from "assets/img/presentation-page/ipad-left-img.jpg";
+import asset2 from "assets/img/presentation-page/ipad-right-img.jpg";
 import React from "react";
 
 // reactstrap components
@@ -17,17 +20,17 @@ function SectionContent() {
                   <img
                     alt="..."
                     className="img"
-                    src={require("assets/img/presentation-page/ipad-content-2.png")}
+                    src={asset0}
                   />
                   <img
                     alt="..."
                     className="area-img add-animation"
-                    src={require("assets/img/presentation-page/ipad-left-img.jpg")}
+                    src={asset1}
                   />
                   <img
                     alt="..."
                     className="info-img add-animation"
-                    src={require("assets/img/presentation-page/ipad-right-img.jpg")}
+                    src={asset2}
                   />
                 </div>
               </Col>
